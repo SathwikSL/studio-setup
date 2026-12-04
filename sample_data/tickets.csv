@@ -1,0 +1,9 @@
+ticket_id,customer_name,service_type,status,created_date,description
+101,Rahul,AC Repair,Open,2026-12-01,AC not cooling
+102,Priya,Plumbing,In Progress,2026-12-01,Water leakage
+103,Arjun,Electrical,Closed,2026-11-29,Fan not working
+104,Sneha,AC Maintenance,Open,2026-11-30,AC requires servicing
+105,Kiran,Plumbing,Closed,2026-11-28,Tap leakage
+106,,AC Repair,Open,2026-12-01,AC making noise
+107,Meera,Plumbing,In Progress,invalid-date,Pipe leakage
+108,Ajay,Electrical,Pending,2026-12-01,Switch not working
