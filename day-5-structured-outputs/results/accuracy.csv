@@ -1,0 +1,41 @@
+prompt_version,sample_id,equipment_correct,urgency_correct,hospital_correct,next_action_present,sample_correct,predicted_equipment,predicted_urgency,predicted_hospital,predicted_next_action
+v1,1,True,True,True,True,True,MRI machine,High,City Hospital,Repair the MRI machine immediately to resume patient examinations.
+v1,2,True,True,True,True,True,ventilator,High,ABC Hospital,Immediate repair or replacement of the ventilator.
+v1,3,True,True,True,True,True,CT scanner,High,Metro Hospital,Repair the CT scanner immediately to resume emergency scans.
+v1,4,True,True,True,True,True,oxygen supply monitor,High,Sunrise Hospital,Investigate and repair the oxygen supply monitor immediately to ensure patient safety.
+v1,5,True,True,True,True,True,defibrillator,High,City Care Hospital,Repair or replace the defibrillator immediately.
+v1,6,True,True,True,True,True,X-ray machine,Medium,Green Hospital,Repair the X-ray machine to resume patient examinations.
+v1,7,True,True,True,True,True,laboratory centrifuge,Medium,,Inspect and service the centrifuge to address the unusual noise.
+v1,8,True,True,True,True,True,ultrasound machine,Medium,ABC Hospital,Inspect and repair the ultrasound machine to resolve image distortion.
+v1,9,True,True,True,True,True,blood analyzer,Medium,Metro Hospital,Investigate and calibrate the blood analyzer to ensure accurate results.
+v1,10,True,True,True,True,True,air conditioning unit,Medium,,Inspect and repair the air conditioning unit to restore proper cooling.
+v1,11,True,True,True,True,True,ECG machine,Medium,City Hospital,Inspect the damaged display of the ECG machine.
+v1,12,True,True,True,True,True,wheelchair,Low,,Repair the loose handle.
+v1,13,True,True,True,True,True,examination lamp,Low,City Care Hospital,Repair the loose switch.
+v1,14,True,True,True,True,True,weighing scale,Low,,Perform routine calibration on the weighing scale.
+v1,15,True,True,True,True,True,patient bed remote control,Low,Sunrise Hospital,Repair the button issue on the remote control.
+v1,16,True,True,True,True,True,suction machine,High,ABC Hospital,Immediate repair or replacement of the suction machine.
+v1,17,True,True,True,True,True,infusion pump,High,Metro Hospital,Immediate inspection and repair of the infusion pump.
+v1,18,True,True,True,True,True,autoclave,Medium,,Investigate the cause of the extended cycle time and perform necessary maintenance.
+v1,19,False,True,True,True,False,hospital printer,Low,,Replace the toner or perform maintenance on the printer.
+v1,20,True,True,True,True,True,oxygen concentrator,Medium,Green Hospital,Investigate and repair the noise issue.
+v2,1,True,False,True,True,False,MRI machine,Medium,City Hospital,Arrange for repair and prioritize patient examinations
+v2,2,True,True,True,True,True,Ventilator,High,ABC Hospital,Arrange immediate repair and provide backup ventilator support
+v2,3,True,True,True,True,True,CT scanner,High,Metro Hospital,Arrange immediate repair and provide alternative scanning options
+v2,4,True,True,True,True,True,Oxygen supply monitor,High,Sunrise Hospital,Immediate inspection and calibration of the monitor to ensure accurate readings
+v2,5,True,True,True,True,True,Defibrillator,High,City Care Hospital,Arrange immediate repair and provide an alternative defibrillator
+v2,6,True,True,True,True,True,X-ray machine,Medium,Green Hospital,Inspect and repair the X-ray machine to resume patient examinations
+v2,7,True,True,True,True,True,Laboratory centrifuge,Medium,,Inspect the centrifuge and assess its operation
+v2,8,True,True,True,True,True,Ultrasound machine,Medium,ABC Hospital,Inspect the ultrasound machine and calibrate or repair as necessary
+v2,9,True,True,True,True,True,Blood analyzer,Medium,Metro Hospital,Inspect the blood analyzer and calibrate if necessary
+v2,10,True,True,True,True,True,Air conditioning unit,Medium,,Inspect and repair the air conditioning unit
+v2,11,True,True,True,True,True,ECG machine,Medium,City Hospital,Schedule inspection and repair of the damaged display
+v2,12,True,True,True,True,True,Wheelchair,Low,,Schedule inspection and repair the loose handle
+v2,13,True,True,True,True,True,Examination lamp,Low,City Care Hospital,Schedule inspection and repair the loose switch
+v2,14,True,True,True,True,True,Weighing scale,Low,,Schedule routine calibration for the weighing scale
+v2,15,True,True,True,True,True,Patient bed remote control,Low,Sunrise Hospital,Schedule inspection and repair the button issue
+v2,16,True,True,True,True,True,Suction machine,High,ABC Hospital,Arrange immediate repair and provide backup suction support
+v2,17,True,True,True,True,True,Infusion pump,High,Metro Hospital,Provide a replacement pump and arrange immediate repair
+v2,18,True,True,True,True,True,Autoclave,Medium,,Inspect the autoclave and determine the cause of the delay
+v2,19,True,True,True,True,True,Printer,Low,,Schedule maintenance to address the faded printing issue
+v2,20,True,True,True,True,True,Oxygen concentrator,Medium,Green Hospital,Inspect the concentrator and check its operation
