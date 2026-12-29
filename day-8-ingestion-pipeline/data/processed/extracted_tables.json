@@ -1,0 +1,5032 @@
+[
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 48,
+        "table_number": 1,
+        "data": [
+            [
+                "1.",
+                "Guidelines for\nCISOs of Central\ngovernment\nMinistries/\nDepartments",
+                "Part-1",
+                "Part-1 of this guideline is for adherence of\nCISOs and DCISOs."
+            ],
+            [
+                "2.",
+                "Cyber security\nGuidelines for\nGovernment\nEmployees",
+                "Part-2",
+                "Part-2 of this guideline is for adherence by\nall government employees, including\noutsourced/contractual/temporary\nemployees who work for government."
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 49,
+        "table_number": 1,
+        "data": [
+            [
+                "S. No",
+                "Instructions to CISO"
+            ],
+            [
+                "1.",
+                "The contact details of CISO and Deputy CISO should be shared with all\nemployees."
+            ],
+            [
+                "2.",
+                "Compliance matrix enclosed as Appendix 1 to be sent to security-\ncompliance@nic.in latest by last Friday of every quarter. This process will be\nmade online in due course."
+            ],
+            [
+                "3.",
+                "CISO and Deputy CISO will only use the designation-based email addresses for\ncommunication. Process of handing over of E-mail addresses and updating of\ncorresponding mobile number of successors to be ensured by CISO and Deputy\nCISO respectively."
+            ],
+            [
+                "4.",
+                "CCMP plan of the Ministry/Department to be prepared and shared with CERT-\nIn. CISO has to ensure that CCMP is implemented for the Ministry/Department."
+            ],
+            [
+                "5.",
+                "Appendix 2 provides basic Network Architecture. It may be referred to review the\nexisting network or while planning a network."
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 64,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "S.",
+                "",
+                "Resource URL",
+                "Description"
+            ],
+            [
+                null,
+                "No",
+                null,
+                null,
+                null
+            ],
+            [
+                "1",
+                null,
+                null,
+                "https://www.meity.gov.in/cyber-security-\ndivision",
+                "Laws, Policies & Guidelines"
+            ],
+            [
+                "2",
+                null,
+                null,
+                "https://www.cert-in.org.in",
+                "Security Advisories, Guidelines & Alerts"
+            ],
+            [
+                "3",
+                null,
+                null,
+                "https://nic-cert.nic.in",
+                "Security Advisories, Guidelines & Alerts"
+            ],
+            [
+                "4",
+                null,
+                null,
+                "https://www.csk.gov.in",
+                "Security Tools & Best Practices"
+            ],
+            [
+                "5",
+                null,
+                null,
+                "https://infosecawareness.in/",
+                "Security Awareness materials"
+            ],
+            [
+                "6",
+                null,
+                null,
+                "http://cybercrime.gov.in",
+                "Report Cyber Crime, Cyber Safety Tips"
+            ],
+            [
+                "7.",
+                null,
+                null,
+                "https://security.nic.in/docs/Security_Policie\ns_for_GOI/Password%20Management%20\nGuidelines.pdf",
+                "NIC Password Policy"
+            ],
+            [
+                "8.",
+                null,
+                null,
+                "https://guidelines.india.gov.in/",
+                "Guidelines for Indian Government\nWebsites"
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 68,
+        "table_number": 1,
+        "data": [
+            [
+                "S.no",
+                "Guidelines",
+                "Compliance",
+                "Remarks"
+            ],
+            [
+                "1",
+                "Is a Cyber Crisis Management Plan (CCMP) prepared\nand implemented for the Ministry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "2",
+                "Whether required process is put in place to ensure that\ntimely action is taken on the alerts and advisories\nshared by CERT-In and NIC-CERT?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "3",
+                "Whether all ICT devices are connected via the internet\ngateway of NIC’s network (i.e. NICNET) and any\nother direct internet connection i.e., broadband,\n3G/4G/5G…etc., withdrawn from office premises?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "4",
+                "Whether inventory of authorized hardware and &\nsoftware is maintained.",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "5",
+                "Whether default credentials of network devices are\nchanged.",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "6",
+                "Is Media Access Control (MAC) address binding or\nIEEE 802.1x done for all systems/IT devices\nconnected in the Ministries/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "7",
+                "Do all Un-managed network devices replaced with\nmanaged devices?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "8",
+                "Whether organisation’s or NIC DNS server is\nconfigured for DNS.",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "9",
+                "Whether DNS queries for public DNS Servers is not\nallowed in the network.",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "10",
+                "Whether host firewall is configured in all systems to\nrestrict lateral movement within the same network\nsegment?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "11",
+                "Whether required process is put in place to implement\nthe policy to restrict Internet connectivity and allow\nonly NICNET connectivity for users who do not\nadhere to guidelines mentioned under the head\n“desktop/laptop and printer security “?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "12",
+                "Is Network firewall configured for the\nministry/department and network access is configured\nas per the requirements of the official work?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "13",
+                "Whether Systems and equipment’s which are obsolete\nand/or using obsolete/ unpatched operating systems,\nare removed from the network of the\nMinistry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 69,
+        "table_number": 1,
+        "data": [
+            [
+                "14",
+                "Whether Kavach Multi-Factor Authentication is\nconfigured or enabled on all the NIC Email Accounts\nin the Ministry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "15",
+                "Whether Network Access control (NAC) is\nimplemented in the Ministry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "16",
+                "Whether UEM (Unified Endpoint Management) is\ndeployed for the Ministry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "17",
+                "Whether DLP (Data Loss Prevention) is deployed for\nthe Ministry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "18",
+                "Whether NBAD (Network Behaviour Anomaly\ndetection) is deployed for the Ministry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "19",
+                "Whether Unified Threat Management (UTM) device\nfor policy-based access control of internet traffic is\ndeployed?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "20",
+                "Whether list of authorized applications/software that\ncan be installed for the system made for the\nMinistry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "21",
+                "Whether remote-desktop software (like Anydesk) are\nblocked to access Network resources from remote?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "22",
+                "Whether use of VPN is made mandatory for accessing\nNetwork Resources from Remote location?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "23",
+                "Whether segmentation of LAN is done to ensure\nseparation of zones?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "24",
+                "Whether internet access is allowed only to systems as\nper the directives of CISO/Deputy CISO/",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "25",
+                "Whether NIC’s DNS Server IP (IPv4: 1.10.10.10 /\nIPv6: 2409::1) is configured as DNS for all\nsystems/servers in the Ministry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "26",
+                "Whether NIC’s NTP Service (samay1.nic.in,\nsamay2.nic.in) is configured as NTP for in all\nsystems/servers in the Ministry/Department?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "27",
+                "Whether network devices like routers, switches meet\nspecifications as per the guidelines?",
+                "☐ Yes ☐ No",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 70,
+        "table_number": 1,
+        "data": [
+            [
+                "S.no",
+                "Guidelines",
+                "Compliance",
+                "Remarks"
+            ],
+            [
+                "1",
+                "Whether segmentation of Wi-Fi users and/or devices\non the basis of SSID is done?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "2",
+                "Whether customized access policies are applied per\nSSID as per the requirements?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "3",
+                "Whether default configuration and credentials of\nWireless access point are changed?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "4",
+                "Whether encryption protocol and features are\nconfigured for wireless access point as per the\nguidelines?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "5",
+                "Whether DNS and NTP server are configured as per\nthe guidelines?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "6",
+                "Whether there are tools in the WLAN platform to\nidentify rogue Access Point or those potentially\nspoofing corporate SSIDs?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "7",
+                "Whether signal leaking out into insecure areas is\nminimized by setting appropriate power levels?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "8",
+                "Whether 802.1x is used for authentication in the Wi-\nFi?",
+                "☐ Yes ☐ No",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 71,
+        "table_number": 1,
+        "data": [
+            [
+                "S.no",
+                "Guidelines",
+                "Compliance",
+                "Remarks"
+            ],
+            [
+                "1",
+                "Whether Standard User (non-administrator) account is set for\nthe user for accessing the computer/laptops for regular work?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "2",
+                "Whether BIOS Password is configured for booting?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "3",
+                "Whether OS update is set to auto-update from a trusted source.",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "4",
+                "Whether Government offered enterprise Antivirus/ EDR client\nis Installed on official desktops/laptops and configured for auto-\nupdate?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "5",
+                "Whether it has been ensured that Applications/software’s used\nare part of authorized list?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "6",
+                "Whether it has been ensured that pirated or software that are not\npart of authorized list of applications/software are uninstalled?",
+                "☐ Yes ☐\nNo",
+                ""
+            ],
+            [
+                "7",
+                "Whether security of password enforced as per the guidelines?",
+                "☐ Yes ☐\nNo",
+                ""
+            ],
+            [
+                "8",
+                "Whether it is ensured to allow only authorized USB storage\ndevices, external storage devices?",
+                "☐ Yes ☐\nNo",
+                ""
+            ],
+            [
+                "9",
+                "Whether printers are configured as per the guidelines?",
+                "☐ Yes ☐ No",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 72,
+        "table_number": 1,
+        "data": [
+            [
+                "S.no",
+                "Guidelines",
+                "Compliance",
+                "Remarks"
+            ],
+            [
+                "1",
+                "Whether logging is enabled on all ICT\nsystems as per the guidelines?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "2",
+                "Whether it has been ensured that the logs\nof ICT Systems are retained for minimum\n180 days unless specified otherwise by\nthe CISO?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "3",
+                "Whether on-boarding of ICT systems to\nPRATIMAAN and IPAM done?",
+                "☐ Yes ☐ No",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 73,
+        "table_number": 1,
+        "data": [
+            [
+                "S.no",
+                "Guidelines",
+                "Compliance",
+                "Remarks"
+            ],
+            [
+                "1",
+                "Whether applications/websites/services are hosted only\nat the designated data centers of Government or Cloud\nService Providers empaneled by MeitY and No\napplication/website is hosted within the LAN segment\nof a Ministry/Department/Office?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "2",
+                "Whether access to the server is restricted and\nappropriate security solutions as recommended by\nCERT-In and NIC-CERT are deployed?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "3",
+                "Whether provision is made to access servers only\nthrough VPN for purpose of administration and/or\nconfiguration?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "4",
+                "Whether user groups are configured as per their role and\nresponsibilities?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "5",
+                "Whether default user accounts are disabled?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "6",
+                "Whether a provision is made to review logs of servers\non daily basis and guidelines to report any suspicious\nactivity related to user access, privilege escalation,\nauthentications with the CISO/Dy CISO are shared?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "7",
+                "Whether server logs are maintained on a separate server\nand there is a provision to store the logs for minimum\nof 180 days unless specified otherwise by the CISO?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "8",
+                "Whether unwanted or unused OS components, services,\nports, applications are uninstalled or disabled?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "9",
+                "Whether there is a staging environment for testing\nfeature releases or to try out update/patch of OS, BIOS\nfirmware, application?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "10",
+                "Whether enterprise level Antivirus/ EDR client\nrecommended by CERT-In and NIC-CERT is installed\non all servers?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "11",
+                "Whether provision is made to update Antivirus client\nand Server with the latest patches/updates?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "12",
+                "Whether IPS (Intrusion Prevention System) and DDOS\n(Distributed Denial of Service ) mitigation tools are\ndeployed for the servers?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "13",
+                "Whether application firewall is deployed for servers?",
+                "☐ Yes ☐ No",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Circular_wqly_2024-07-24.pdf",
+        "page": 74,
+        "table_number": 1,
+        "data": [
+            [
+                "14",
+                "Whether multiple servers are configured to ensure\navailability of services and load balancer is used to\nbalance the load across the servers?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "15",
+                "Whether security audit of server/application is carried\nout before deployment with a provision to audit once a\nyear/or every time the application is\nupgraded/customized?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "16",
+                "Whether all Websites and Applications are “https”\nenabled with a valid SSL/TLS Certificate?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "17",
+                "Whether Websites and Applications of\nMinistry/Department/Office are integrated with NIC\nSSO (parichay.nic.in) for authentication/login purposes\nfor Government Employees?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "18",
+                "Whether Websites and Applications of\nMinistry/Department/Office have MFA/2FA enabled\nfor login purpose for general public?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "19",
+                "Whether the websites of the Ministry/department follow\n‘Guidelines for Indian Government Websites’ (GIGW)\nissued by MEITY?",
+                "☐ Yes ☐ No",
+                ""
+            ],
+            [
+                "20",
+                "Whether it is ensured that all applications and websites\nwill be audited by CERT-In empaneled auditing\norganisation prior to hosting and at-least once annually\nand also after any major changes?",
+                "☐ Yes ☐ No",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 29,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "S. N.",
+                "",
+                "",
+                "Project",
+                "",
+                "",
+                "Line Ministry/ Department Responsible",
+                ""
+            ],
+            [
+                "",
+                "01",
+                "",
+                "",
+                "Income Tax",
+                "",
+                "",
+                "M/o Finance/Central Board of Direct Tax",
+                ""
+            ],
+            [
+                "2 Passport M/o External Affairs",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "03",
+                "",
+                "",
+                "MCA21",
+                "",
+                "",
+                "M/o Company Affairs",
+                ""
+            ],
+            [
+                "04 Insurance D/o Financial Services",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "05",
+                null,
+                null,
+                "National Citizen Database",
+                null,
+                null,
+                "",
+                "M/o Home Affairs/Registrar General of India",
+                ""
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "(RGI )",
+                null
+            ],
+            [
+                "06 Central Excise D/o Revenue/Central Board of Excise & Custom",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "07",
+                null,
+                null,
+                "Pensions",
+                null,
+                null,
+                "",
+                "D/o Pensions & Pensioners welfare & Dept. of",
+                ""
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "Expenditure",
+                null
+            ],
+            [
+                "08 Banking D/o Financial Services",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "09",
+                null,
+                null,
+                "e-Office",
+                null,
+                null,
+                "",
+                "D/o Administrative Reforms & Public",
+                ""
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "Grievances",
+                null
+            ],
+            [
+                "10 Posts D/o Posts",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "11",
+                "",
+                "",
+                "Visa & Immigration",
+                "",
+                "",
+                "M/o Home Affairs",
+                ""
+            ],
+            [
+                "12 e-Sansad# Parliament of India, Lok-Sabha Secretariat",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "13",
+                null,
+                null,
+                "",
+                "Common IT Roadmap for Para Military",
+                "",
+                "M/o Home affairs",
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "Forces#",
+                null,
+                null,
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 30,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "S. N.",
+                "",
+                "",
+                "Project",
+                "",
+                "",
+                "Line Ministry/ Department Responsible",
+                ""
+            ],
+            [
+                "",
+                "01",
+                "",
+                "",
+                "Land Records",
+                "",
+                "",
+                "M/o Rural Development",
+                ""
+            ],
+            [
+                "02 Road Transport M/o Road Transport & Highway",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "03",
+                null,
+                null,
+                "Property Registration",
+                null,
+                null,
+                "",
+                "D/o Land Resources and D/o Electronics and Information",
+                ""
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "Technology",
+                null
+            ],
+            [
+                "04 Agriculture D/o Agriculture & Cooperation",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "05",
+                "",
+                "",
+                "Treasuries",
+                "",
+                "",
+                "M/o Finance",
+                ""
+            ],
+            [
+                "06 Municipalities M/o Urban Development and Poverty Alleviation",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "07",
+                "",
+                "",
+                "Gram Panchayats",
+                "",
+                "",
+                "M/o Panchayati Raj",
+                ""
+            ],
+            [
+                "08 Commercial Taxes M/o Finance",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "09",
+                "",
+                "",
+                "Police",
+                "",
+                "",
+                "M/o Home affairs",
+                ""
+            ],
+            [
+                "10 Employment M/o Labour & Employment\nExchanges",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "11",
+                "",
+                "",
+                "School Education",
+                "",
+                "",
+                "D/o School Education and Literacy",
+                ""
+            ],
+            [
+                "12 Health D/o Health and Family Welfare",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "13",
+                "",
+                "",
+                "PDS",
+                "",
+                "",
+                "D/o Food and Public Distribution",
+                ""
+            ],
+            [
+                "14 e-Vidhaan# Parliament of India, Lok-Sabha Secretariat",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "15",
+                "",
+                "",
+                "Agriculture 2.0#",
+                "",
+                "",
+                "D/o Agriculture",
+                ""
+            ],
+            [
+                "16 Rural Development# D/o Rural Development",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "17",
+                null,
+                null,
+                "",
+                "Women and Child",
+                "",
+                "M/o Women and Child Development",
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "Development#",
+                null,
+                null,
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 31,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "S. N.",
+                "",
+                "",
+                "Project",
+                "",
+                "",
+                "Line Ministry/ Department Responsible",
+                ""
+            ],
+            [
+                "",
+                "01",
+                "",
+                "",
+                "EDI (E-Commerce)",
+                "",
+                "",
+                "M/o Commerce & Industry and D/o Commerce",
+                ""
+            ],
+            [
+                "02 E-Biz D/o Industrial Policy & Promotion and D/o Electronics and\nInformation Technology",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "03",
+                null,
+                null,
+                "",
+                "Common Services",
+                "",
+                "D/o Electronics and Information Technology",
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "Centres",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "04 India Portal D/o Electronics and Information Technology and D/o\nAdministrative Reforms & Public Grievances",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "05",
+                "",
+                "",
+                "E-Courts",
+                "",
+                "",
+                "D/o Justice, M/o Home Affairs",
+                ""
+            ],
+            [
+                "06 E-Procurement M/o Commerce & Industry/ DGS&D",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "07",
+                null,
+                null,
+                "",
+                "National Service",
+                "",
+                "D/o Electronics and Information Technology",
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "Delivery Gateway",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "08 Financial Inclusion# D/o Financial Services",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "09",
+                null,
+                null,
+                "",
+                "National",
+                "",
+                "D/o Science & Technology",
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "Geographical",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "Information System#",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "10 Social Benefits# M/o Social Justice and Empowerment as the leader and other\nwelfare departments as co-owners",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "11",
+                null,
+                null,
+                "",
+                "Roads and Highways",
+                "",
+                "M/o Road Transport & Highways",
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "Information System",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "(RAHI) #",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "12 e-Bhasha # D/o Electronics and Information Technology",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "13",
+                null,
+                null,
+                "",
+                "National Mission on",
+                "",
+                "D/o Higher Education",
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "Education Through",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                "ICT (NMEICT) #",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "14 Urban Governance # Ministry of Urban Development",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 32,
+        "table_number": 1,
+        "data": [
+            [
+                "S.N.",
+                null,
+                null,
+                "Areas",
+                null,
+                "Sub components",
+                null
+            ],
+            [
+                "1",
+                null,
+                null,
+                "Technology for Education (e-\nEducation)",
+                null,
+                " All Schools connected with broadband\n Free wifi in all schools (250,000)\n Digital Literacy program\n MOOCs – develop pilot Massive Online Open\nCourses",
+                ""
+            ],
+            [
+                "2",
+                null,
+                null,
+                "Technology for Health\n(e-Healthcare)",
+                null,
+                " Online medical consultation\n Online medical records\n Online medicine supply\n Pan-India exchange for patient information\n Pilots – 2015; Full coverage in 3 years",
+                null
+            ],
+            [
+                "3",
+                null,
+                null,
+                "Technology for Planning",
+                null,
+                " GIS based decision making\n National GIS MMP",
+                ""
+            ],
+            [
+                "4",
+                null,
+                null,
+                "Technology for Farmers",
+                null,
+                " Real time price information\n Online ordering of inputs\n Online cash, loan, relief payment with mobile\nbanking",
+                null
+            ],
+            [
+                "5",
+                null,
+                null,
+                "Technology for Security",
+                null,
+                " Mobile Emergency Services",
+                null
+            ],
+            [
+                "6",
+                null,
+                null,
+                "Technology for Financial\nInclusion",
+                null,
+                " Mobile Banking\n Micro-ATM program\n CSCs/ Post Offices",
+                null
+            ],
+            [
+                "",
+                "7",
+                "",
+                "Technology for Justice",
+                "",
+                " e-Courts, e-Police, e-Jails, e-Prosecution",
+                ""
+            ],
+            [
+                "8",
+                "8",
+                null,
+                "Technology for Cyber\nSecurity",
+                null,
+                " National Cyber Security Co-ordination Center",
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 33,
+        "table_number": 1,
+        "data": [
+            [
+                "S.N.",
+                "Major Components",
+                "Content",
+                null
+            ],
+            [
+                "1",
+                "Government Business Process\nRe-engineering using IT to\nimprove transactions",
+                " Form Simplification, reduction",
+                ""
+            ],
+            [
+                null,
+                null,
+                " Online applications and tracking, Interface",
+                null
+            ],
+            [
+                null,
+                null,
+                "between departments",
+                null
+            ],
+            [
+                null,
+                null,
+                " Use of online repositories e.g. school",
+                null
+            ],
+            [
+                null,
+                null,
+                "certificates, voter ID cards, etc.",
+                null
+            ],
+            [
+                null,
+                null,
+                " Integration of services and platforms – UIDAI,",
+                null
+            ],
+            [
+                null,
+                null,
+                "Payment Gateway, Mobile Platform, EDI",
+                null
+            ],
+            [
+                "2",
+                "Electronic Databases",
+                " All databases and information to be made\nelectronic, not manual",
+                null
+            ],
+            [
+                "3",
+                "Workflow automation",
+                " Workflow inside government offices to be",
+                ""
+            ],
+            [
+                null,
+                null,
+                "made automated and visible to citizens",
+                null
+            ],
+            [
+                "4",
+                "Public Grievance Redressal\nusing IT",
+                " Using IT to automate, respond, analyse data to\nidentify and resolve persistent problems\n Largely process improvements",
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 34,
+        "table_number": 1,
+        "data": [
+            [
+                "Sl. No.",
+                null,
+                null,
+                "Support Components",
+                null,
+                "Line Ministry/ Department Responsible",
+                null
+            ],
+            [
+                "01",
+                null,
+                null,
+                "Core Policies\n(Cyber Security Policy, National IT\nPolicy, Open Standard Policy etc.)",
+                "",
+                "D/o Electronics and Information Technology",
+                null
+            ],
+            [
+                "02",
+                null,
+                null,
+                "Core Infrastructure\n(SWAN, NII, SDCs, Mobile Seva,\nPayment Gateway, GI Cloud etc.) *",
+                null,
+                "D/o Electronics and Information Technology",
+                null
+            ],
+            [
+                "",
+                "03",
+                "",
+                "Support Infrastructure (CSCs, etc.) *",
+                "",
+                "D/o Electronics and Information Technology",
+                ""
+            ],
+            [
+                "",
+                "04",
+                "",
+                "Technical Assistance",
+                null,
+                "D/o Electronics and Information Technology",
+                null
+            ],
+            [
+                "",
+                "05",
+                "",
+                "R&D",
+                "",
+                "D/o Electronics and Information Technology",
+                ""
+            ],
+            [
+                "06",
+                "06",
+                null,
+                "Human Resource Development &\nTraining",
+                null,
+                "D/o Electronics and Information Technology and\nD/o Administrative Reforms & Public Grievances",
+                null
+            ],
+            [
+                "07",
+                null,
+                null,
+                "Awareness & Assessment",
+                null,
+                "D/o Electronics and Information Technology and\nD/o Administrative Reforms & Public Grievances",
+                ""
+            ],
+            [
+                "08",
+                null,
+                null,
+                "Organization structures",
+                null,
+                "D/o Electronics and Information Technology and\nD/o Administrative Reforms & Public Grievances",
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 41,
+        "table_number": 1,
+        "data": [
+            [
+                "concerned",
+                "",
+                "Government"
+            ],
+            [
+                "Organization",
+                "may",
+                "consider"
+            ],
+            [
+                "exceptions,",
+                "with",
+                "sufficient"
+            ],
+            [
+                "justification.",
+                "",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 47,
+        "table_number": 1,
+        "data": [
+            [
+                "S. No.",
+                "Data elements",
+                "Values"
+            ],
+            [
+                "",
+                "",
+                ""
+            ],
+            [
+                "1.",
+                "Title",
+                "Framework for Adoption of Open Source Software"
+            ],
+            [
+                null,
+                null,
+                "in e-Governance Systems"
+            ],
+            [
+                "",
+                "",
+                null
+            ],
+            [
+                null,
+                null,
+                ""
+            ],
+            [
+                "2.",
+                "Title Alternative",
+                "Framework for OSS Adoption"
+            ],
+            [
+                "3.",
+                "Document Identifier",
+                "Framework for OSS Adoption: 01"
+            ],
+            [
+                "4.",
+                "Document Version,",
+                "Version 1.0 (April, 2015)"
+            ],
+            [
+                null,
+                "month, year of release",
+                null
+            ],
+            [
+                "",
+                null,
+                ""
+            ],
+            [
+                "5.",
+                "Present Status",
+                "Final"
+            ],
+            [
+                "6.",
+                "Publisher",
+                "Departmentof Electronics and"
+            ],
+            [
+                null,
+                null,
+                "InformationTechnology(DeitY),"
+            ],
+            [
+                "",
+                "",
+                null
+            ],
+            [
+                null,
+                null,
+                "MinistryofCommunications&InformationTechnology"
+            ],
+            [
+                null,
+                "",
+                null
+            ],
+            [
+                null,
+                null,
+                "(MCIT),"
+            ],
+            [
+                null,
+                null,
+                "GovernmentofIndia(GoI)"
+            ],
+            [
+                "7.",
+                "Date of Publishing",
+                "April, 2015"
+            ],
+            [
+                "",
+                "",
+                ""
+            ],
+            [
+                "8.",
+                "Type of Standard",
+                "Framework"
+            ],
+            [
+                null,
+                "Document",
+                null
+            ],
+            [
+                "",
+                null,
+                ""
+            ],
+            [
+                "9.",
+                "Enforcement Category",
+                "Advisory"
+            ],
+            [
+                "10.",
+                "Creator",
+                "DeitY, NIC"
+            ],
+            [
+                "11.",
+                "Contributor",
+                "OTC, NIC"
+            ],
+            [
+                "12.",
+                "Brief Description",
+                "\"Framework for Adoption of Open Source Software\""
+            ],
+            [
+                null,
+                null,
+                "suggests a set of recommendations and procedures"
+            ],
+            [
+                "",
+                "",
+                null
+            ],
+            [
+                null,
+                null,
+                "for promoting, managing and enhancing the adoption"
+            ],
+            [
+                null,
+                null,
+                "of OSS in e-Governance Systems in India."
+            ],
+            [
+                null,
+                null,
+                "It highlights the impact of adoption of OSS in"
+            ],
+            [
+                null,
+                null,
+                "Government, influencing factors, mutual impact of"
+            ],
+            [
+                null,
+                null,
+                "Open Standards and OSS, establishing enterprise"
+            ],
+            [
+                null,
+                null,
+                "security with OSS, unified software development for"
+            ],
+            [
+                null,
+                null,
+                "all major devices using standards based web browser"
+            ],
+            [
+                null,
+                null,
+                "and use of localisation."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 48,
+        "table_number": 1,
+        "data": [
+            [
+                "S. No.",
+                "Data elements",
+                "Values"
+            ],
+            [
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "",
+                "The Framework suggests neutral guidelines to select"
+            ],
+            [
+                null,
+                null,
+                "software and the process for induction of OSS"
+            ],
+            [
+                null,
+                null,
+                "solution. The ecosystem suggested to promote the"
+            ],
+            [
+                null,
+                null,
+                "adoption of OSS describes required institutional"
+            ],
+            [
+                null,
+                null,
+                "mechanism, collaboration with key stakeholders like"
+            ],
+            [
+                null,
+                null,
+                "Industry, OSS Communities, Academia, collaborative"
+            ],
+            [
+                null,
+                null,
+                "mechanism, offering of services based on OSS,"
+            ],
+            [
+                null,
+                null,
+                "provisioning of support services on OSS and"
+            ],
+            [
+                null,
+                null,
+                "integration with on-going initiatives."
+            ],
+            [
+                "13.",
+                "Target Audience",
+                " Government Departments and Agencies"
+            ],
+            [
+                "",
+                "",
+                " Information and Communication Technology (ICT)"
+            ],
+            [
+                null,
+                null,
+                "industry (playing the roles of suppliers, developers,"
+            ],
+            [
+                null,
+                "",
+                null
+            ],
+            [
+                null,
+                null,
+                "implementers and maintainers, integrators, service-"
+            ],
+            [
+                null,
+                null,
+                "providers) implementing e-Governance projects."
+            ],
+            [
+                null,
+                null,
+                " Academia working in e-Governance domain."
+            ],
+            [
+                "14.",
+                "Owner of approved",
+                "DeitY,MCIT,NewDelhi"
+            ],
+            [
+                null,
+                "Framework",
+                null
+            ],
+            [
+                "",
+                null,
+                ""
+            ],
+            [
+                "15.",
+                "Subject",
+                "Open Source Software"
+            ],
+            [
+                "16.",
+                "Subject. Category",
+                "Adoption Framework"
+            ],
+            [
+                "17.",
+                "Coverage. Spatial",
+                "INDIA"
+            ],
+            [
+                "18.",
+                "Format",
+                "PDF"
+            ],
+            [
+                "19.",
+                "Language",
+                "English"
+            ],
+            [
+                "20.",
+                "Rights. Copyrights",
+                "DeitY, MCIT, New Delhi"
+            ],
+            [
+                "21.",
+                "Source",
+                "Different resources, as indicated in the document"
+            ],
+            [
+                "22.",
+                "Relation",
+                "Policy on Adoption of Open Source Software in GoI"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 51,
+        "table_number": 1,
+        "data": [
+            [
+                "Scope",
+                "This Framework provides a set of recommendations and\nprocedures for promoting, managing and adopting OSS as a\npreferred option in e-Governance Systems."
+            ],
+            [
+                "Applicability of this\nDocument",
+                "All e-Governance systems."
+            ],
+            [
+                "Need for the Framework",
+                "(a)To implement one of the objectives of the National Policy on\nInformation Technology, 2012 i.e. \"Adopt Open standards and\npromote open source and open technologies”.\n(b)To widen the adoption of OSS to cover various National &\nState projects based on experience, expertise & feedback.\n(c)To imzprove the ecosystem of OSS (Support for OSS Tools,\nProject Planning, Development, Deployment, create community\n& industry support within the country and Capacity Building).\n(d)To minimise the informal use of OSS and absorption of OSS\ntechnology by limited number of internal experts\n(e)To mitigate the risks like hidden lock-ins and poor\nmaintainability & sustainability of OSS.\n(f)To plan and provide the resources (time, funding, man-power\nand efforts) required to achieve the targets.\n(g)To reap the maximum socio economic benefits as a result of\nthe adoption of OSS.\n(h)To improve citizen interface and similarly to establish\nsystems for a better strategic control & ownership of e-Gov\nprojects."
+            ],
+            [
+                "Targeted Stakeholders",
+                "(a)Government Departments and Agencies.\n(b)Information and Communication Technology (ICT) industry\n(playing the roles of suppliers, developers, implementers and\nmaintainers, integrators, service-providers) implementing e-\nGovernance projects.\n(c)Academia working in e-Governance domains."
+            ],
+            [
+                "When to use the\nframework",
+                "(a)Development & Implementation of new e-Governance\nsystems.\n(b)Enhancements & Up-gradation of existing/legacy e-\nGovernance systems."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 52,
+        "table_number": 1,
+        "data": [
+            [
+                "Nature of Applicability",
+                "Advisory"
+            ],
+            [
+                "Areas most suited for\nOSS:",
+                "1. Database,\n2. Application/Web Server,\n3. Server Operating System,\n4. Software defined Networking,\n5. Cloud Platform (including Virtualisation and Server Operating\nSystem),\n6. Desktop Operating System (including Office Productivity\nTool),\n7. Cross-Platform Application Development (Unified Software\nDevelopment for Mobile, Tablet, laptop and Desktop)."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 66,
+        "table_number": 1,
+        "data": [
+            [
+                "Environment for",
+                "OSS-library",
+                "OSS-library hosted",
+                "OSS-library",
+                "OSS-library"
+            ],
+            [
+                null,
+                "hosted without",
+                "with modified source",
+                "distributed to",
+                "distributed to"
+            ],
+            [
+                "OSS-library Use",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                "modified source",
+                null,
+                "customer without",
+                "customer with"
+            ],
+            [
+                null,
+                null,
+                "",
+                null,
+                null
+            ],
+            [
+                "License Type",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "modified source",
+                "modified source"
+            ],
+            [
+                null,
+                "",
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                ""
+            ],
+            [
+                "Highly Liberal (Public\nDomain, MIT)",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                null,
+                null,
+                "",
+                "",
+                ""
+            ],
+            [
+                "Liberal (Apache-v2,",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "BSD(New))",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "",
+                "",
+                ""
+            ],
+            [
+                "Less Protective",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "(LGPLv2, MPL, EPL,",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "",
+                "",
+                ""
+            ],
+            [
+                "LGPLv3)",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "Protective (GPLv2,",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "GPLv3)",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "",
+                "",
+                ""
+            ],
+            [
+                "Highly Protective",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "(GPL3 Affero)",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "Violet denotes the OSS license with less or no restrictions for the particular environment.",
+                null,
+                null,
+                null,
+                ""
+            ],
+            [
+                "Yellow denotes the OSS license with moderate protection for the particular environment.",
+                null,
+                null,
+                null,
+                ""
+            ],
+            [
+                "Blue denotes the OSS license with more protection for the particular environment.",
+                null,
+                null,
+                null,
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 81,
+        "table_number": 1,
+        "data": [
+            [
+                "“xxxxxxx”",
+                "This notation indicates that the solution/language “xxxxxxx” is a well-"
+            ],
+            [
+                null,
+                "accepted “core product”."
+            ],
+            [
+                "",
+                "This colour denotes set of Minimal Core OSS solutions for Application\nDevelopment & Deployment"
+            ],
+            [
+                "",
+                null
+            ],
+            [
+                "",
+                "This colour denotes set of Minimal Core OSS solutions for Application\nDevelopment Specific case & for Infrastructure"
+            ],
+            [
+                "",
+                null
+            ],
+            [
+                "",
+                "This colour denotes set of Additional OSS solutions for Building\nMobile Native (OS-Android, iOS, Windows Phone, BlackBerry,\nSymbian) Applications (Development & Deployment) using HTML,\nCSS, JavaScript."
+            ],
+            [
+                "",
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 82,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "",
+                "",
+                "New Projects",
+                null,
+                "Legacy Projects",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                "",
+                "Functional\nAreas for",
+                "OWT Technology Stack",
+                null,
+                "Java Technology Stack",
+                null,
+                "PHP Technology Stack",
+                null,
+                null
+            ],
+            [
+                "",
+                "",
+                "Tools",
+                "Preferred",
+                "Remarks –\nNo\ndiscriminati\non",
+                "Preferred",
+                "Remarks –",
+                "Preferred",
+                "Remarks",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "–",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null,
+                "No",
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "discriminati",
+                null,
+                "No",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "on",
+                null,
+                "discrimin",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "ation",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                "",
+                null,
+                null,
+                null
+            ],
+            [
+                "Minimal Core Solutions",
+                "Solutions for\nApplication\nDevelopment\n&\nDeployment",
+                "Programmi\nng\nLanguage\nClient-side",
+                "HTML (5.0),",
+                "HTML (5.0),\nCSS (3.0),\nJavaScript\n(1.8.x),\nJquery\n(2.1.x)",
+                "HTML (5.0/4.01), CSS (3.0/2.1), JavaScript (1.8.x),\nJquery (2.1.x)",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "CSS (3.0),",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "JavaScript",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(1.8.x),",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "Jquery",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(2.1.x)",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Relational\nDatabase",
+                "PostgreSQL",
+                "",
+                "PostgreSQL\nCommunity\nEditionC\n(9.4.x/8.4)",
+                "MariaDB\nCommunity\nEdition\n(10.0.x)/\nMySQL\nCommunity\nEditionC\n(5.6.x)",
+                "PostgreSQL\nCommunity\nEditionC\n(9.4.x/8.4)",
+                null,
+                "MariaD\nB\nCommu\nnity\nEdition\n(10.0.x)\n/\nMySQL\nCommu\nnity\nEditionC\n(5.6.x)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "Community",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "EditionC",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(9.4.x)",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Web\nService\nFramewor\nk",
+                "Apache CXF",
+                "Symfony\n(2.6.x )",
+                "Apache CXF\n(3.0.x) with\nApache\nTomcatC\n(7.0.x)",
+                "",
+                "Symfony\n(2.6.x )",
+                null,
+                "CakePH\nP\n(2.6.x)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "(3.0.x) with",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "Apache",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "TomcatC",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(7.0.x)",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Web /\nHTTP\nServer",
+                "Apache",
+                "Nginx (1.6.x)",
+                "Apache\nHTTP Server\n(2.4.x/2.2.X)",
+                "Nginx\n(1.6.x)",
+                "Apache HTTP\nServer\n(2.4.x/2.2.X)",
+                null,
+                "Nginx\n(1.6.x)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "HTTP",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "ServerC",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(2.4.x)",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Programmi\nng\nLanguage\nServer-side\nand Library",
+                "Core Java,",
+                "PHP\n(5.6.x/5.5.x/\n5.4.x/5.3.x)",
+                "Core Java,\nOpenJDKC\n(1.7/1.6)",
+                "",
+                "PHP\n(5.6.x/5.5.x/5\n.4.x/5.3.x)",
+                null,
+                "PHP\n(5.6.x/5\n.5.x/5.4\n.x/5.3.x\n)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "OpenJDKC",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(1.7)",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 83,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "",
+                "Server Side\nFramewor\nk",
+                "",
+                "",
+                "Apache\nWicket\nFramework\n(6.x\n/1.5/1.4)\nwith\nextensions",
+                "Struts\n(2.3.x) /\nSpring (4.x)",
+                "Symfony\n(2.6.x ) with\nextensions",
+                "-\nCakePH\nP\n(2.6.x)"
+            ],
+            [
+                null,
+                null,
+                "Application\nServer",
+                "",
+                "",
+                "",
+                "",
+                "Apache HTTP\nServer\n(2.4.x/2.2.X)",
+                "Apache\nHTTP\nServer\n(2.4.x/2\n.2.X)"
+            ],
+            [
+                null,
+                "Solutions for\nonly\nApplication\nDevelopment",
+                "IDE",
+                "EclipseC (4.x)",
+                "- Netbeans\n(8.x)",
+                "EclipseC\n(4.4.x) with\nextensions",
+                "- Netbeans\n(8.x)",
+                "EclipseC\n(4.4.x) with\nextensions",
+                "-\nNetbea\nns (8.x)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "with",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "extensions",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Source\nCode\nControl",
+                "Apache",
+                "- Git (2.3.x)",
+                "Apache\nSubversionC\n(1.8.x)",
+                "- Git (2.3.x)",
+                "Apache\nSubversionC\n(1.8.x)",
+                "- Git\n(2.3.x)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "SubversionC",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(1.8.x)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Document\nation",
+                "LibreOfficeC",
+                "- Openoffice\n(4.x)",
+                "LibreOfficeC\n(4.x)",
+                "-\nOpenoffice\n(4.x)",
+                "LibreOfficeC\n(4.x)",
+                "-\nOpenof\nfice\n(4.x)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "(4.x)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                "Solutions for\nInfrastructure",
+                "Server\nOperating\nSystem",
+                "CentOSC",
+                "Ubuntu(14.0\n4/12.04/)",
+                "CentOSC\n(7.x/6.x/5.x)",
+                "Ubuntu(14.\n04/12.04/)",
+                "CentOSC\n(7.x/6.x/5.x)",
+                "Ubuntu\n(14.04/\n12.04)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "(7.x)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Desktop\nOperating\nSystem",
+                "Ubuntu",
+                "BOSS (5.0) /\nFedora\n(21.x)",
+                "Ubuntu\n(14.04/12.0\n4)",
+                "BOSS (5.0)\n/ Fedora\n(21.x)",
+                "Ubuntu\n(14.04/12.04.",
+                "BOSS\n(5.0) /\nFedora\n(21.x)"
+            ],
+            [
+                null,
+                null,
+                null,
+                "(14.04)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Authentica\ntion with\nSingle Sign\nOn",
+                "Central Authentication Service (CAS) (4.x/3.5.x)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Directory\nServices",
+                "OpenLDAPC (2.4.x)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 84,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "Solutions for\nIndependent\nusage",
+                "Portal/CM\nS",
+                "DrupalC\n(7.3.x)",
+                "",
+                "Liferay\nCommunity\nEdition (6.x)",
+                "",
+                "DrupalC\n(7.3.x)",
+                "Joomla\n(3.3.x/2\n.x)"
+            ],
+            [
+                null,
+                null,
+                "Digital\nArchival\nRepository",
+                "DspaceC (5.x)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Integrated\nLibrary\nSystems",
+                "KohaC (3.18)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "E-learning",
+                "MoodleC (2.8.x)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "Additional Solutions",
+                "Solutions for\nApplication\nDevelopment\n&\nDeployment",
+                "Database\nReplication",
+                "SymmetricDS (1.7.16)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Building\nMobile\nNative (OS-\nAndroid,\niOS,\nWindows\nPhone,\nBlackBerry,\nSymbian)",
+                "Apache-",
+                "Apache-\nCordova\n(4.2.x)\n(PhoneGap)",
+                "- Not\nApplicable",
+                "- Not\nApplicable",
+                "- Not\nApplicable",
+                "- Not\nApplica\nble"
+            ],
+            [
+                null,
+                null,
+                null,
+                "Cordova",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(4.2.x)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "(PhoneGap)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "",
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Build Tool",
+                "Apache\nMaven\n(3.2.x)",
+                "",
+                "Apache\nMaven\n(3.2.x)",
+                "",
+                "Phing\n(2.10.x)",
+                ""
+            ],
+            [
+                null,
+                null,
+                "GIS Server",
+                "Geo Server\n(2.6.x)",
+                "",
+                "Geo Server\n(2.6.x)",
+                "",
+                "Map server\n(6.4.x)",
+                ""
+            ],
+            [
+                null,
+                null,
+                "GIS\nDesktop",
+                "Quantum\nGIS (2.x)",
+                "GRASS GIS\n(7..x), gvSIG\n(2.x)",
+                "GvSIG (2.x)",
+                "Quantum\nGIS (2.x),\nGRASS GIS\n(6.4.x)",
+                "Quantum GIS\n(2.x)",
+                "GRASS\nGIS\n(7.x),\ngvSIG\n(2.x)"
+            ],
+            [
+                null,
+                null,
+                "GIS\nDatabase",
+                "PostGIS (2.x)",
+                "",
+                "PostGIS (2.x)",
+                "",
+                "PostGIS (2.x)",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 85,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "",
+                "Non-\nRelational\nDatabase",
+                "Apache\nCassandra\n(2.x)",
+                "- Apache\nHbase\n(0.984) with\nHadoop\n(2.6.0)\n- Apache\nCouchDB\n(1.6.x) (JSON\nData Type\nonly)",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                null,
+                null,
+                "Object\nRelational\nMapping",
+                "Hibernate\n(4.3.x)",
+                "",
+                "Hibernate\n(4.3.x)",
+                "",
+                "Doctrine\n(2.4.x)",
+                ""
+            ],
+            [
+                null,
+                null,
+                "Database\nAdministra\ntion",
+                "PgAdmin III\n(1.20.x)",
+                "",
+                "PgAdmin III\n(1.20.x)",
+                "PhpMyAdm\nin (4.3.x)",
+                "PgAdmin III\n(1.20.x)/php\npgAdmin(5.1.\nx)",
+                "PhpMy\nAdmin\n(4.3.x)"
+            ],
+            [
+                null,
+                null,
+                "Database\nReporting",
+                "Jasper\nReport\n(5.6.x) with\niReport\nDesigner\n(5.5.x)",
+                "Birt (4.4.x)",
+                "Jasper\nReport\n(5.6.x) with\niReport\nDesigner\n(5.5.x)",
+                "Birt (4.4.x)",
+                "MPDF (5.7.x)",
+                ""
+            ],
+            [
+                null,
+                "Solutions for\nInfrastruce",
+                "Virtualisati\non",
+                "Xen Server (6.5.x) / Xen Cloud Platform (XCP) (1.6/1.1)",
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 85,
+        "table_number": 2,
+        "data": [
+            [
+                "CloudStack\n(4.4.x)",
+                "OpenStack\n(Version\n2014.2-\nJuno)",
+                "CloudStack\n(4.4.x)",
+                "OpenStack\n(Version\n2014.2-\nJuno)",
+                "",
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                "Video\nConference",
+                "Apache\nOpenMeeti\nngs (3.0)",
+                "",
+                "Apache\nOpenMee\ntings (3.0)",
+                "",
+                "Apache\nOpenMeet\nings (3.0)",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 86,
+        "table_number": 1,
+        "data": [
+            [
+                "Solutions\nfor\nApplication\nTesting",
+                "Testing",
+                "QUnit\n(1.17.x)\nJUNit (4.x)\nApache\nJmeter\n(2.12)\nW3C\nmarkup\nValidators\nservice",
+                "",
+                "QUnit\n(1.17.x)\nJUNit (4.x)\nApache\nJmeter\n(2.12)\nW3C\nmarkup\nValidators\nservice",
+                "",
+                "Phpunit\n(4.x)\nApache\nJmeter\n(2.12)\nW3C\nmarkup\nValidators\nservice",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 87,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "",
+                "OSS",
+                null
+            ],
+            [
+                "",
+                null,
+                "",
+                ""
+            ],
+            [
+                "",
+                "Functional Area for Solutions",
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "Preferred",
+                "Optional"
+            ],
+            [
+                "",
+                "",
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                "",
+                ""
+            ],
+            [
+                "",
+                "Java Programming Language",
+                "",
+                ""
+            ],
+            [
+                "",
+                null,
+                "IcedTea",
+                ""
+            ],
+            [
+                null,
+                "Environment",
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                "",
+                ""
+            ],
+            [
+                "",
+                "PHP Programming Language",
+                "PHP",
+                ""
+            ],
+            [
+                "",
+                "Document type for simple Hyper Text",
+                "",
+                ""
+            ],
+            [
+                "",
+                null,
+                "HTML 5",
+                "HTML 4"
+            ],
+            [
+                null,
+                "Web Content",
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                "",
+                ""
+            ],
+            [
+                "",
+                "Document type for complex Hyper",
+                "",
+                ""
+            ],
+            [
+                "",
+                null,
+                "HTML 5",
+                "XHTML 1.1"
+            ],
+            [
+                null,
+                "Text Web Content",
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                "",
+                ""
+            ],
+            [
+                "",
+                "Cascading Style sheet",
+                "CSS 3",
+                "CSS 2"
+            ],
+            [
+                "",
+                "Client Side Scripting Library",
+                "jQuery",
+                ""
+            ],
+            [
+                "",
+                "Java Framework",
+                "Apache Wicket",
+                "Struts, Spring"
+            ],
+            [
+                "",
+                "PHP Framework",
+                "Symfony",
+                "CakePHP"
+            ],
+            [
+                "",
+                "Python Framework",
+                "Django",
+                ""
+            ],
+            [
+                "",
+                "Java Application Server",
+                "Apache-Tomcat",
+                "Jetty"
+            ],
+            [
+                "",
+                "",
+                "",
+                "jBoss (Community"
+            ],
+            [
+                "",
+                "Java Enterprise Application Server",
+                "Apache-TomEE",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "Edition)"
+            ],
+            [
+                "",
+                "",
+                "",
+                null
+            ],
+            [
+                "",
+                "Web (HTTP) Server",
+                "Apache-HTTP",
+                "Nginx"
+            ],
+            [
+                "",
+                "PHP Application Server",
+                "Apache-HTTP with mod-php",
+                ""
+            ],
+            [
+                "",
+                "RDBMS Database Server",
+                "PostgreSQL",
+                "MariaDB"
+            ],
+            [
+                "",
+                "IDE for Java",
+                "Eclipse-JDT",
+                "NetBeans"
+            ],
+            [
+                "",
+                "IDE for PHP",
+                "Eclipse-PDT",
+                "NetBeans"
+            ],
+            [
+                "",
+                "Documentation",
+                "LibreOffice",
+                "Openoffice"
+            ],
+            [
+                "",
+                "Source Code Control",
+                "Apache Subversion",
+                "Git"
+            ],
+            [
+                "",
+                "Performance Load Testing",
+                "Apache Jmeter",
+                ""
+            ],
+            [
+                "",
+                "Java Unit Testing",
+                "Junit",
+                ""
+            ],
+            [
+                "",
+                "PHP Unit Testing",
+                "Phpunit",
+                ""
+            ],
+            [
+                "",
+                "PHP CMS",
+                "Drupal",
+                "Wordpress, Joomla"
+            ],
+            [
+                "",
+                "Java Object Relational Mapping",
+                "Hibernate",
+                "MyBatis"
+            ],
+            [
+                "",
+                "PHP Object Relational Mapping",
+                "Doctrine",
+                "Propel"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 88,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "",
+                "",
+                "PhpPgAdmin"
+            ],
+            [
+                null,
+                "RDBMS Database Administration",
+                "PgAdmin",
+                null
+            ],
+            [
+                "",
+                null,
+                null,
+                ""
+            ],
+            [
+                null,
+                "",
+                "",
+                null
+            ],
+            [
+                "",
+                "Virtualisation",
+                "Xen Cloud Platform",
+                "KVM"
+            ],
+            [
+                "",
+                "Cloud Platform",
+                "CloudStack, Meghdoot",
+                "OpenStack"
+            ],
+            [
+                "",
+                "",
+                "CentOS , BOSS Advanced Server ,",
+                ""
+            ],
+            [
+                "",
+                "Server Operating System",
+                null,
+                "Ubuntu Server"
+            ],
+            [
+                null,
+                null,
+                "Debian",
+                null
+            ],
+            [
+                "",
+                "",
+                null,
+                ""
+            ],
+            [
+                "",
+                "Desktop OS",
+                "BOSS, Ubuntu , Debian, Fedora",
+                ""
+            ],
+            [
+                "",
+                "Authentication with Single Sign On",
+                "Central Authentication Service (CAS)",
+                "Shibboleth"
+            ],
+            [
+                "",
+                "Digital Archival Repository",
+                "Dspace",
+                ""
+            ],
+            [
+                "",
+                "RDBMS Database Replication",
+                "SymmetricDS",
+                ""
+            ],
+            [
+                "",
+                "Java GIS Server",
+                "GeoServer",
+                ""
+            ],
+            [
+                "",
+                "PHP GIS Server",
+                "UMN MapServer",
+                ""
+            ],
+            [
+                "",
+                "",
+                "",
+                "GRASS GIS,"
+            ],
+            [
+                "",
+                "GIS Desktop",
+                "Quantum GIS",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "gvSIG"
+            ],
+            [
+                "",
+                "",
+                "",
+                null
+            ],
+            [
+                "",
+                "Java Build Tool",
+                "Apache Maven",
+                "Apache Ant"
+            ],
+            [
+                "",
+                "PHP Build Tool",
+                "Phing",
+                ""
+            ],
+            [
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                null,
+                "Integrated Library Systems",
+                "Koha",
+                "Evergreen"
+            ],
+            [
+                "",
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Video Conference",
+                "Apache OpenMeetings",
+                "Ekiga"
+            ],
+            [
+                "",
+                "E-learning",
+                "Moodle",
+                "Sakai"
+            ],
+            [
+                "",
+                "Directory Services",
+                "OpenLDAP",
+                ""
+            ],
+            [
+                "",
+                "Graphics Applications",
+                "GIMP",
+                "Dia"
+            ],
+            [
+                "",
+                "",
+                "",
+                "Rythmbox,"
+            ],
+            [
+                "",
+                "Audio/Video Applications",
+                "VLC, Movie Player",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "Amarok"
+            ],
+            [
+                "",
+                "",
+                "",
+                null
+            ],
+            [
+                "",
+                "PDF Reader",
+                "Evince",
+                "Okular"
+            ],
+            [
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "PDF Creator",
+                "Libre Office",
+                "Open Office"
+            ],
+            [
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "DVD/CD Burner",
+                "Brasero",
+                "K3B"
+            ],
+            [
+                "",
+                "File Compression",
+                "7Zip, File Roller",
+                "Gzip, Tar"
+            ],
+            [
+                "",
+                "Document Scanning",
+                "Xsane",
+                "Simple-Scan"
+            ],
+            [
+                "",
+                "Vector Image Creation",
+                "Inkscape",
+                "Libre Office Draw"
+            ],
+            [
+                "",
+                "",
+                "",
+                "OpenOffice.org /"
+            ],
+            [
+                "",
+                "PDF desktop publishing",
+                "Scribus",
+                null
+            ],
+            [
+                null,
+                null,
+                null,
+                "LibreOffice"
+            ],
+            [
+                "",
+                "",
+                "",
+                null
+            ],
+            [
+                "",
+                "Postscript view",
+                "GNU GV",
+                "Evince"
+            ],
+            [
+                "",
+                "Mail Client",
+                "Thunderbird , Icedove",
+                "Evolution, Kmail"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 89,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "",
+                "",
+                "KAddressBook"
+            ],
+            [
+                null,
+                "Address Book",
+                "Evolution",
+                null
+            ],
+            [
+                "",
+                null,
+                null,
+                ""
+            ],
+            [
+                null,
+                "",
+                "",
+                null
+            ],
+            [
+                "",
+                "Text Editor",
+                "gEdit",
+                "Kate"
+            ],
+            [
+                "",
+                "Console Text Editor",
+                "Vi , emacs",
+                "Vim"
+            ],
+            [
+                "",
+                "Chatting (Audio/Video)",
+                "Empathy, Pidgin",
+                "Kopete"
+            ],
+            [
+                "",
+                "Image Viewer",
+                "Eye of Gnome",
+                "Gwenview"
+            ],
+            [
+                "",
+                "File Transfer",
+                "Filezila",
+                "Gftp"
+            ],
+            [
+                "",
+                "Printer Management",
+                "CUPS",
+                ""
+            ],
+            [
+                "",
+                "3D Creations Tools",
+                "Blender",
+                "K-3d"
+            ],
+            [
+                "",
+                "Remote Management",
+                "VNC, RDP Vinagre",
+                "grdesktop"
+            ],
+            [
+                "",
+                "Backup Software",
+                "Bacula",
+                ""
+            ],
+            [
+                "",
+                "Network Monitoring Tools",
+                "Nagios",
+                ""
+            ],
+            [
+                "",
+                "Antivirus",
+                "Clamav",
+                ""
+            ],
+            [
+                "",
+                "FTP server",
+                "vsftpd",
+                ""
+            ],
+            [
+                "",
+                "Email Server",
+                "Postfix",
+                "Sendmail"
+            ],
+            [
+                "",
+                "Proxy server",
+                "Squid",
+                ""
+            ],
+            [
+                "",
+                "Web Server Statistics",
+                "AWStats",
+                "Webalizer"
+            ],
+            [
+                "",
+                "Blog Engine",
+                "Wordpress",
+                ""
+            ],
+            [
+                "",
+                "Wiki",
+                "Mediawiki",
+                ""
+            ],
+            [
+                "",
+                "Spatial Database",
+                "PostGIS",
+                ""
+            ],
+            [
+                "",
+                "Project Management",
+                "DotProject",
+                "Redmine"
+            ],
+            [
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Issue tracking System",
+                "Trac",
+                "MantisBT"
+            ],
+            [
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Network Security Tool",
+                "Nmap",
+                ""
+            ],
+            [
+                "",
+                "Calendar",
+                "Lightning",
+                ""
+            ],
+            [
+                "",
+                "CRMApacheOfbiz",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Diagram Creation",
+                "Dia",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 109,
+        "table_number": 1,
+        "data": [
+            [
+                "S.No",
+                "Description",
+                "Percentage Deployments"
+            ],
+            [
+                "1",
+                "Linux Physical Servers (including RedHat, CentOS,",
+                "32 %"
+            ],
+            [
+                "",
+                "Debian, Ubuntu, BOSS, SUSE etc.)",
+                ""
+            ],
+            [
+                "2",
+                "Windows Physical Servers",
+                "65 %"
+            ],
+            [
+                "3",
+                "Other OS Physical Servers (including Solaris, IRIX, etc.)",
+                "3 %"
+            ],
+            [
+                "4",
+                "Linux Virtual Machines",
+                "69 %"
+            ],
+            [
+                "5",
+                "Windows Virtual Machines",
+                "31 %"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 115,
+        "table_number": 1,
+        "data": [
+            [
+                "Typical Total Cost of Ownership (TCO) Estimation",
+                null,
+                null,
+                null,
+                ""
+            ],
+            [
+                "",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                "",
+                null,
+                "Cost",
+                "",
+                ""
+            ],
+            [
+                "Cost Category",
+                null,
+                null,
+                null,
+                null
+            ],
+            [
+                null,
+                null,
+                "",
+                null,
+                null
+            ],
+            [
+                "Search",
+                "Cost of up-front evaluation study",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Cost of up-front proof of concept\nimplementation",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Total Search Cost",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Acquisition",
+                "Cost of Software",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Cost of Customisation for business needs",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Cost of Integration (to current platform)",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Total Acquisition Cost",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Integration",
+                "Cost of Migration (data and users)",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Cost of Training",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Cost of Process and Best Practice change",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Total Integration Cost",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Use",
+                "Cost of Support services - in house",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Cost of Support services – contracted",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Cost of Maintenance and Upgrades",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Software scaling (for change in user or\ntransaction volumes)",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Total Use Cost",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Retire",
+                "Exit costs (in relation to hardware and software)",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Exit costs (in relation to changeover, re-training)",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Total Retire Cost",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "Total Cost",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 118,
+        "table_number": 1,
+        "data": [
+            [
+                "Stakeholder",
+                "Roles & responsibilities"
+            ],
+            [
+                "Senior\nManagement",
+                "Policy / Decision Makers from Government who take decisions\non the Projects; they guide Project Management."
+            ],
+            [
+                "Project\nManagers",
+                "Government / Department users who are responsible for the\nProjects and adopts the policies & guidelines taken by the\nSenior Management; they supervise the services from\nregistered partners like Product-Partner, Technology Experts,\nSystem-Developer, System-Integrator, Service-Provider."
+            ],
+            [
+                "System-\nDeveloper",
+                "Person / Agency who is assigned with development,\ndeployment and maintenance of systems under the supervision\nof Project Management; they avail the services from Product-\nPartner, Technology Experts, System-Integrator, Service-\nProvider; they may be from Government / Industry / Academia\n/ Community / Consortia / R&D Institute."
+            ],
+            [
+                "System-\nIntegrator",
+                "Person / Agency who integrates various e-Governance systems\ndeveloped by the System-developer and services from Service-\nProviders; they may avail the services from Product-Partner,\nTechnology Experts; they may be from Government / Industry."
+            ],
+            [
+                "Service-Provider",
+                "Person / Agency who offers e-Services and Infrastructure-\nServices; their services are availed by the System-developers\nand System-integrators; they may be from Government /\nIndustry / Academia / Community / Consortia / R&D Institute."
+            ],
+            [
+                "Product-Partner",
+                "Person / Agency who offers product specific solution; they are\nregistered partners from Industry / Academia / Community /\nConsortia / R&D Institute; they offer source-code level\nenhancements on the identified OSS solution."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 119,
+        "table_number": 1,
+        "data": [
+            [
+                "Technology Experts",
+                "Registered Domain experts from Community, Academia, R&D\nInstitutes and Government"
+            ],
+            [
+                "End-User",
+                "Person / Agency who avails the e-Services of the system\ndeveloped; they may be Citizen, Business-Organisation,\nEmployee of a Government organisation, another Government\nunit."
+            ],
+            [
+                "Community",
+                "A complete ecosystem of a particular OSS solution which\nincludes Developer, User, Partner Company and Trust."
+            ],
+            [
+                "Developer",
+                "Person who builds up the OSS solution; some are paid by the\nUser-Company / Trust / Partner-Company / Other-Institutions;\nothers work on a voluntary basis."
+            ],
+            [
+                "User",
+                "Person, who adopts the particular OSS solution, provides\nfeedback and suggestions on new features, tests existing\nfeatures, and offers ideas for the direction of OSS solution;\nsome users engage the commercial support services on the\nOSS solution from the Partner-Companies / Trust / Developer."
+            ],
+            [
+                "Partner-Company",
+                "Organisation which offers commercial support services (like\nsupport, maintenance, training, certification, consulting,\ninstallation, enhancements & bug-fixes) on the OSS solution;\nreceives payment (like annual fees, subscription fees,\nroyalties) from the User and paid / unpaid works from the\nDeveloper."
+            ],
+            [
+                "Trust",
+                "A core foundation or a company that maintains and\ncoordinates the entire project of the OSS solution; it receive\nannual fees from Partner-Companies; it also receives fees from\nthe User for new features in the OSS solution."
+            ],
+            [
+                "Consultant",
+                "Person who advises Government on various e-Governance\nsystems. The person may be from Government / Industry."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 142,
+        "table_number": 1,
+        "data": [
+            [
+                "interest of",
+                "uniform",
+                "policy"
+            ],
+            [
+                "enforcement and security, it is",
+                null,
+                null
+            ],
+            [
+                "recommended",
+                "that",
+                "these"
+            ],
+            [
+                "organizations",
+                "should",
+                "consider"
+            ],
+            [
+                "migrating to the",
+                "core service of the",
+                null
+            ],
+            [
+                "IA.",
+                "",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 143,
+        "table_number": 1,
+        "data": [
+            [
+                "S.N.",
+                "TERM",
+                "DEFINITION"
+            ],
+            [
+                "1",
+                "Users",
+                "Refers to Government/State/UT employees who are accessing\nthe Government e-mail services."
+            ],
+            [
+                "2",
+                "Implementing\nagency (IA)",
+                "For the purpose of this policy, the implementing agency is\n“National Informatics Centre” under the Department of\nElectronics and Information Technology, Ministry of\nCommunications and Information Technology, Government of\nIndia"
+            ],
+            [
+                "3",
+                "Organization",
+                "For the purpose of this policy, organisation refers to all\nministries/departments/offices/statutory bodies/autonomous\nbodies, both at the Central and State level. Government\norganizations offering commercial services are not included."
+            ],
+            [
+                "4",
+                "Competent\nAuthority",
+                "Officer responsible for taking and approving all decisions\nrelating to this policy in his Organization"
+            ],
+            [
+                "5.",
+                "Nodal Officer",
+                "Officer responsible for all matters relating to this policy who\nwill coordinate on behalf of the Organization"
+            ],
+            [
+                "6",
+                "DSC",
+                "A digital signature is a mathematical scheme for\ndemonstrating the authenticity of a digital message or\ndocument. A valid digital signature gives the recipient reason to\nbelieve that the e-mail was created by a known sender, such that\nthe sender cannot deny having sent the e-mail (authentication\nand non-repudiation) and that the e-mail was not altered in\ntransit (integrity)."
+            ],
+            [
+                "7",
+                "VPN",
+                "A virtual private network extends a private network across a\npublic network, such as the Internet. It enables a computer to\nsend and receive data across shared or public networks as if it\nwere directly connected to the private network, while\nbenefitting from the functionality, security and management\npolicies of the private network"
+            ],
+            [
+                "8",
+                "OTP",
+                "A one-time password (OTP) is a password that is valid for\nonly one login session or transaction. OTPs avoid a number of\nshortcomings that are associated with traditional (static)\npasswords."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 144,
+        "table_number": 1,
+        "data": [
+            [
+                "9",
+                "POP",
+                "POP is short for Post Office Protocol, a protocol used to\nretrieve e-mail from a mail server."
+            ],
+            [
+                "10",
+                "IMAP",
+                "IMAP is short for “The Internet Message Access\nProtocol”, a protocol used to retrieve e-mail from a remote\nmail server. Unlike POP, in IMAP, Messages are displayed\non your local computer but are kept and stored on the mail\nserver. IMAP allows you to sync your folders with the e-\nmail server which is not possible using POP."
+            ],
+            [
+                "11",
+                "Deactivation",
+                "Deactivation of an account means that the account can no\nlonger be accessed. All e-mails sent to a deactivated account\nshall bounce to the sender"
+            ],
+            [
+                "12",
+                "Phishing",
+                "Phishing is a fraudulent attempt, usually made through e-\nmail, to steal a user’s personal information. Phishing e-mails\nalmost always tell a user to click a link that takes the user to\na site from where the personal information is requested.\nLegitimate organisations would never request this\ninformation via e-mail. Users should never click on a link. A\nuser should always type a URL in the browser even if the\nlink appears genuine."
+            ],
+            [
+                "13",
+                "Intranet",
+                "An intranet is a private network that is contained within an\norganization. For the purpose of this policy, computers\nconnected to an intranet are not allowed to connect to\ninternet."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 155,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "S no.",
+                "",
+                "",
+                "Term",
+                "",
+                "",
+                "Definition",
+                ""
+            ],
+            [
+                "1",
+                null,
+                null,
+                "Users",
+                null,
+                null,
+                "Refers to Government/State/UT employees/contractual\nemployees who are accessing the Government services",
+                null,
+                null
+            ],
+            [
+                "2",
+                null,
+                null,
+                "Organization",
+                null,
+                null,
+                "Ministry/Department/Statutory Body/Autonomous body under\nCentral and State Governments",
+                null,
+                null
+            ],
+            [
+                "3",
+                null,
+                null,
+                "Competent\nAuthority",
+                null,
+                null,
+                "Officer responsible for taking and approving all decisions\nrelating to this policy in his Organization",
+                null,
+                null
+            ],
+            [
+                "4.",
+                null,
+                null,
+                "Nodal Officer",
+                null,
+                null,
+                "Officer responsible for all matters relating to this policy who\nwill coordinate on behalf of the Organization",
+                null,
+                null
+            ],
+            [
+                "5",
+                null,
+                null,
+                "Implementing\nAgency (IA)",
+                null,
+                null,
+                "A Body which will be responsible for ensuring compliance\nwith this policy with reference to network services including\npower to take precautionary and penal actions as specified in\nthis policy.",
+                null,
+                null
+            ],
+            [
+                "6",
+                null,
+                null,
+                "Nodal Agency",
+                null,
+                null,
+                "Respective organization responsible for ensuring compliance with this\n120\npolicy with respect to use of It resources except network services.",
+                null,
+                null
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 156,
+        "table_number": 1,
+        "data": [
+            [
+                "7",
+                "Internet",
+                "Internet is a network of the interlinked computer networking\nworldwide, which is accessible to the general public. These\ninterconnected computers work by transmitting data through a special\ntype of packet switching which is known as the IP or the internet\nprotocol"
+            ],
+            [
+                "8",
+                "Intranet",
+                "An intranet is a private network that is contained within an\norganization. For the purpose of this policy, computers\nconnected to an intranet are not allowed to connect to internet.\n141"
+            ],
+            [
+                "9",
+                "End point\ncompliance",
+                "End point compliance is an approach to network protection\nthat requires each computing device on a network to comply\nwith certain standards before network access is granted.\nEndpoints can include desktops, laptops, smart\nphones, tablets etc"
+            ],
+            [
+                "10",
+                "Wireless",
+                "Any type of computer network that uses wireless data\nconnections for connecting network nodes. For the purpose of\nthis policy, all the GoI wireless networks will be deployed in a\nsecure manner."
+            ],
+            [
+                "11",
+                "Social Media",
+                "Applies to social networking sites, blogs, electronic\nnewsletters, online forums, social networking sites, and other\nservices that permit users to share information with others in a\ncontemporaneous manner."
+            ],
+            [
+                "12",
+                "Contractor/contra\nctual employees",
+                "An employee who works under contract for GoI. A contract\nemployee is hired for a specific job or assignment. A contract\nemployee does not become a regular addition to the GoI staff\nand is not considered a permanent employee of GoI"
+            ],
+            [
+                "13",
+                "Security Incident",
+                "Any adverse event which occurs on any part of the government\ndata and results in security threat/breach of the data"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 161,
+        "table_number": 1,
+        "data": [
+            [
+                "S. N.",
+                "Data elements",
+                "Values"
+            ],
+            [
+                "1.",
+                "Title",
+                "Policy on Collaborative Application\nDevelopment by Opening the Source Code of\nApplications."
+            ],
+            [
+                "2.",
+                "Document Version,\nCreation date",
+                "Version 1.0"
+            ],
+            [
+                "3.",
+                "Publisher",
+                "Ministry of Communication and Information\nTechnology, Department of Electronics and\nInformation Technology (DeitY)"
+            ],
+            [
+                "4.",
+                "Date of Publishing",
+                "Date of Notification"
+            ],
+            [
+                "5.",
+                "Type of Standard\nDocument\n(Policy/Technical\nSpecification/Best\nPractice/Guideline/Proces\ns)",
+                "Policy"
+            ],
+            [
+                "6.",
+                "Creator\n(An entity primarily\nresponsible for making the\nresource)",
+                "Ministry of Communications and Information\nTechnology, Department of Electronics and\nInformation Technology (DeitY)"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 162,
+        "table_number": 1,
+        "data": [
+            [
+                "S. N.",
+                "Data elements",
+                "Values"
+            ],
+            [
+                "7.",
+                "Contributor\n(An entity responsible for\nmaking contributions to\nthe resource)",
+                "DeitY, Govt. of India, Jharkhand IT\ndepartment & NIC Jharkhand State Unit,\nRanchi"
+            ],
+            [
+                "8.",
+                "Brief Description",
+                "The policy intends to increase the pace\nof e-Goverance application development and\nrapid roll out/implementation by adopting an\nopen-source development model. The\nGovernment of India wants to promote re-use\nof existing developed applications. By\nopening the source code, the Govt. wants\nsuccessful, scalable, high quality eGov\napplications to be developed in a\ncollaborative manner. It also wants new\napplications to be developed to encourage\ncreativity - both inside and outside the\nGovernment by encouraging collaborative\ndevelopment between Govt.\ndepartments/agencies and private\norganizations, citizens and developers to\ncreate innovative eGov applications and\nsolutions.\neGov application source open approach\nincluding the use and release of application\nsource code to public can reduce costs and\ndevelopment time and improve the overall\nquality and security through increased\ntransparency and mass peer review."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 163,
+        "table_number": 1,
+        "data": [
+            [
+                "S. N.",
+                "Data elements",
+                "Values"
+            ],
+            [
+                "9.",
+                "Target Audience\n(Who would be referring /\nusing the document)",
+                "All Central and State Government\nDepartments, and other Government\nAgencies providing public services\nelectronically, Government & private\norganizations engaged by Government\ndepartments, other application developers,\nOEMs, Audit Agencies etc"
+            ],
+            [
+                "10.",
+                "Owner of approved\nPolicy",
+                "Ministry of Communication and Information\nTechnology, Department of Electronics and\nInformation Technology (DeitY)"
+            ],
+            [
+                "11.",
+                "Coverage Spatial",
+                "India"
+            ],
+            [
+                "12.",
+                "Language\n(To be translated in other\nIndian languages later)",
+                "English (To be translated in other Indian\nlanguages later)"
+            ],
+            [
+                "13.",
+                "Copyrights",
+                "Ministry of Communications and Information\nTechnology, Department of Electronics and\nInformation Technology (DeitY)"
+            ],
+            [
+                "14.",
+                "Source\n(Reference to the resource\nfrom which present\nresource is derived)",
+                "NIL"
+            ],
+            [
+                "15.",
+                "Relation\n(Relation with other e-\nGovernance standards\nnotified by DeitY)",
+                "N/A"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 168,
+        "table_number": 1,
+        "data": [
+            [
+                "#",
+                "Stakeholders",
+                "Role",
+                "Actions Required"
+            ],
+            [
+                "1.",
+                "Department of\nElectronics &\nInformation\nTechnology\nMinistry of\nCommunications\nand Information\nTechnology",
+                "Facilitator",
+                " Overall Guidance &\nFunding for the project\n Issuing Policy on\nCollaborative Application\nDevelopment by Opening\nthe Source Code of\nGovernment Applications\n Issue of Guidelines"
+            ],
+            [
+                "2.",
+                "NIC (System\nSoftware Division)",
+                "Implementation\nAgency for\nPlatform\n128",
+                " Awareness & Promotion\n Application Owner\nOnboarding\n Setting up, ownership and\noperational management of\nCollaborative Application\nDevelopment Platform."
+            ],
+            [
+                "3.",
+                "Ministries/\nDepartments/ NIC/\nCDAC etc.",
+                "Application\nOwners/\ndevelopers",
+                " Compliance to “Policy on\nCollaborative Application\nDevelopment by Opening\nthe Source Code of\nGovernment Applications”\n Release of source code of\nexisting stable applications\nas per policy\n Usage of Collaborative\nApplication Development\nPlatform for application\ndevelopment\n Contribution to projects\nlisted/ published on\nCollaborative Application\nDevelopment Platform"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 199,
+        "table_number": 1,
+        "data": [
+            [
+                "Application Details",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Application Name",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Application Current Version",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Released on",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Certification (if any, done by)",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Provider department details",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Initial cost of application development",
+                "",
+                "",
+                "",
+                ""
+            ],
+            [
+                "Proposed effort and cost of application",
+                "",
+                "Effort:",
+                "Man",
+                "Months"
+            ],
+            [
+                "customization for Cloud enablement (in case1 55",
+                null,
+                "Cost: INR",
+                "",
+                ""
+            ],
+            [
+                "the application is not cloud enabled)",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 199,
+        "table_number": 2,
+        "data": [
+            [
+                "S No",
+                "Compliance Component",
+                "Rating (between 1",
+                "Weight",
+                "Provide"
+            ],
+            [
+                "",
+                "",
+                "– 6)",
+                "",
+                "Details"
+            ],
+            [
+                "1.",
+                "Is master data, screen labels, user",
+                "",
+                "4",
+                ""
+            ],
+            [
+                "",
+                "alerts, reports, dashboards",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "configurable (not hardcoded in the",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "application)",
+                "",
+                "",
+                ""
+            ],
+            [
+                "2.",
+                "Are business rules configurable",
+                "",
+                "4",
+                ""
+            ],
+            [
+                "",
+                "(managed using rule-set engines",
+                "",
+                "",
+                ""
+            ],
+            [
+                "",
+                "and not hardcoded in application)",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 200,
+        "table_number": 1,
+        "data": [
+            [
+                "3.",
+                "Are workflows configurable (not\nhardcoded in the application)",
+                "",
+                "4",
+                ""
+            ],
+            [
+                "4.",
+                "Is user interface (application\nscreens - look & feel) customizable",
+                "",
+                "4",
+                ""
+            ],
+            [
+                "5.",
+                "Can the application be integrated\nwith SMS Gateway and/or\nMessaging Systems",
+                "",
+                "5",
+                ""
+            ],
+            [
+                "6.",
+                "Can the application be integrated\nwith other external applications /\ncomponents / services, implies:\n(i) Application can be integrated\nwith payment gateway, third party\napplications etc.\n(ii) Application can be integrated\nwith third party components such as\nIdentity & Access Management1 5\nTools etc.",
+                "6",
+                "4",
+                ""
+            ],
+            [
+                "7.",
+                "Can the application be integrated\nwith other external applications /\ncomponents / services, implies: The\napplication has defined interface\npoints and mechanism for data\nexchange",
+                "",
+                "4",
+                ""
+            ],
+            [
+                "8.",
+                "In case required, is the application\ndeveloped in such a manner that it\ncan support offline data entry &\nsynchronization mechanisms.",
+                "",
+                "2",
+                ""
+            ],
+            [
+                "9.",
+                "Is the application designed on a\n‘Multi-Tiered’ architecture, implies:\n(i) Are tiers configurable with\nminimal effect to other tiers\n(ii) Is there clear segregation of\nduties between presentation,\nbusiness and database layers",
+                "",
+                "4",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 201,
+        "table_number": 1,
+        "data": [
+            [
+                "10.",
+                "Is the application scalable",
+                "",
+                "5",
+                ""
+            ],
+            [
+                "11.",
+                "Is the application deployable on\nmultiple platforms",
+                "",
+                "1",
+                ""
+            ],
+            [
+                "12.",
+                "Is the application developed on\nService Oriented Architecture",
+                "",
+                "3",
+                ""
+            ],
+            [
+                "13.",
+                "Is the application deployable on\nmultiple databases",
+                "",
+                "3",
+                ""
+            ],
+            [
+                "14.",
+                "Can the application be deployed as\npackaged installation and creates\nverification log for the installation",
+                "",
+                "2",
+                ""
+            ],
+            [
+                "15.",
+                "15\nDoes the application have\nmultilingual capabilities, implies:\nthat the application is UNICODE\ncompliant",
+                "8",
+                "3",
+                ""
+            ],
+            [
+                "16.",
+                "Can new features be added in the\napplication from a remote central\nlocation, implies: application\nsupports automated patch\nmanagement",
+                "",
+                "3",
+                ""
+            ],
+            [
+                "17.",
+                "Is the application developed in a\nmanner that in case newer versions\nof the core application are released,\nit does not affect the integrated\ncomponents to the core application.",
+                "",
+                "4",
+                ""
+            ],
+            [
+                "18.",
+                "Are the application release\nmanagement, configuration\nmanagement and version\nmanagement clearly articulated\nwith well-defined policies, implies:\nproject artifacts such as SRS, FRS,\nRTM etc. are available.",
+                "",
+                "5",
+                ""
+            ],
+            [
+                "19.",
+                "Is the application developed in a\nmanner that it is multiple browser\ncompatible including backward\ncompatibility of bowsers",
+                "",
+                "3",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 202,
+        "table_number": 1,
+        "data": [
+            [
+                "20.",
+                "If required, is the application\naccessible through multiple clients\nincluding handheld devices, tablets,\nsmartphones etc.",
+                "",
+                "3",
+                ""
+            ],
+            [
+                "21.",
+                "Does the application support Multi-\nTenancy?",
+                "",
+                "5",
+                ""
+            ],
+            [
+                "22.",
+                "Is the application designed to store\nconfiguration files outside the\napplication & allowed to be\nchanged in run-time?",
+                "",
+                "4",
+                ""
+            ],
+            [
+                "23.",
+                "Is the application designed to be\nScale-Out or Scale-In? 15",
+                "9",
+                "5",
+                ""
+            ],
+            [
+                "24.",
+                "Is the application designed to be\nStateless?",
+                "",
+                "5",
+                ""
+            ],
+            [
+                "25.",
+                "Does the application assume any\nspecific infrastructure dependency?",
+                "",
+                "3",
+                ""
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 203,
+        "table_number": 1,
+        "data": [
+            [
+                "S No.",
+                "Keyword",
+                "Definition"
+            ],
+            [
+                "1",
+                "Product",
+                "A well-developed product is defined as an integrated packaged\nsolution which is available to the end user for ready to use. This\nproposed solution may require configurations to adapt to the\nbusiness processes of the end user. Also the product should only\nallow for minor customizations to localize the solution for end\nuser department / agency."
+            ],
+            [
+                "2",
+                "Service Contract",
+                "A service contract is defined as a physical contract which is\nsigned between the service provider and service consumer. In\ncontext of the project service provider would imply, the App\nproviding department / agency / stakeholder and the service\nconsumer would imply the department / agency that would be\nusing the product."
+            ],
+            [
+                "3",
+                "Loose Coupling\nof Services",
+                "It is explained as concept wherein the individual services\ndesigned, developed and integrated as part of the solution are\nloosely coupled in the solution, so that in case another solution,\nservice wants to use / re-use the service they are able to do so."
+            ],
+            [
+                "4",
+                "Service\nReusability",
+                "It is explained as a concept wherein the individual services\ndesigned under a solution for a particular business unit can be\nreused by configuring certain parameters to suite the business\n159\nrequirements of another business / functional unit."
+            ],
+            [
+                "5",
+                "Service\nAbstraction",
+                "It is explained as a concept wherein the application development\ntakes account of the reusability factor and allows for the\ndeveloped service and its components to available for other\nservices / solutions. This would also ensure that there is\ntransparency in the development of the application and that\nfeatures can be reused as part of other services."
+            ],
+            [
+                "6",
+                "Service\nDiscoverability",
+                "It is explained as a concept wherein services loosely coupled\nunder a solution are easily identifiable, so that other services /\nsolutions do not replicate the logic defined in another service.\nThis would help in weeding out redundant logic in the\ndeveloped application code and make its performance\noptimized."
+            ],
+            [
+                "7",
+                "Service\nAutonomy",
+                "It is explained as a concept wherein the services which are\nloosely coupled, discoverable and can be easily abstracted are\nsingle as far as their development is concerned. It implies that\nthe functional logic that has been developed for the service is not\nrequired to be replicated in as part of another development in the"
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 204,
+        "table_number": 1,
+        "data": [
+            [
+                "S No.",
+                "Keyword",
+                "Definition"
+            ],
+            [
+                "",
+                "",
+                "same solution."
+            ],
+            [
+                "8",
+                "Service Location\nTransparency",
+                "It is explained as a concept wherein a service that has been\ndeveloped under a solution, is not only discoverable to other\nsolutions / services, but is also denotes clearly its location, such\nas locally available, available on the networked data center or\navailable on the cloud. This would ensure that the end user /\nsolution are able to use the service independent of its physical\nlocation."
+            ],
+            [
+                "9",
+                "Service\nGranularity",
+                "It is explained as concept wherein each service is developed in a\nmanner that it easily understood, used by other services, and that\nthe actions performed under the services are transparent. This\nwould include the maintaining the activity logs – including user\ninformation, delta change, time stamps,"
+            ],
+            [
+                "10",
+                "Platform &\nDatabase\nAgnostic",
+                "It is explained as concept wherein the solution is developed in a\nmanner that it has ability to integrate with other systems,\ndeveloped diverse platforms, in addition to being interoperable\nwith multiple databases available. This would ensure that service\ndelivery is the prime forte of the solution, while technology and\ninfrastructure support its delivery."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 208,
+        "table_number": 1,
+        "data": [
+            [
+                "S.N.",
+                "List of Gazette Notifications and Office Memorandum"
+            ],
+            [
+                "1",
+                "Chapter 1: The e-Kranti Framework"
+            ],
+            [
+                null,
+                "Status: Notified through Office Memorandum 5(12)/2015-EG-I dated: 8th May, 2015\nSubject: Approval of Approach and Key Components of e-Kranti: National e-\nGovernance Plan (NeGP) 2.0\nhttp://deity.gov.in/sites/upload_files/dit/files/Office%20Memorandum%20on%20e-\nKranti.pdf"
+            ],
+            [
+                "2",
+                "Chapter 2: Policy on Adoption of Open Source Software for Government of India"
+            ],
+            [
+                null,
+                "Status: Notified through Gazette Notification vide REGD. No. D.L.-33004/99 No. 79]\ndated: 27th March, 2015\nSubject: “Policy on Adoption of Open Source Software for Government of India”"
+            ],
+            [
+                "3",
+                "Chapter 3: Framework for Adoption of Open Source Software in e-Governance\nSystems"
+            ],
+            [
+                null,
+                "Status: Notified through Gazette Notification vide REGISTERED No. DL(N)-\n04/0007/2003-05 No. 20] dated: 16 May – 22 May, 2015\nSubject: “Framework for Adoption of Open Source Software in e-Governance\nSystems”\nhttps://egovstandards.gov.in/system/files/PublicReviewDocument/Framework_on_OS\nS_Ver0.8.pdf"
+            ],
+            [
+                "4",
+                "Chapter 4: Policy on Open Application Programming Interfaces (APIs) for\nGovernment of India"
+            ],
+            [
+                null,
+                "Status: Approved and is in process of Gazette Notification\nSubject: ““Policy on Open Application Programming Interfaces (APIs) for\nGovernment of India”\nhttp://deity.gov.in/sites/upload_files/dit/files/Open_APIs_19May2015.pdf"
+            ],
+            [
+                "5",
+                "Chapter 5: Email Policy of Government of India"
+            ],
+            [
+                null,
+                "Status: Notified through Extra Ordinary Gazette vide REGD. No. D. L.-33004/99 No."
+            ]
+        ]
+    },
+    {
+        "source": "Policy-Document.pdf",
+        "page": 209,
+        "table_number": 1,
+        "data": [
+            [
+                "",
+                "44] dated 19.02.2015\nSubject: “E-mail Policy of Government of India”\nhttp://deity.gov.in/sites/upload_files/dit/files/Gazette_notification_of%20E-\nmail_Policy_of_Government_of_India.pdf"
+            ],
+            [
+                "6",
+                "Chapter 6: Policy on Use of IT Resources of Government of India"
+            ],
+            [
+                null,
+                "Status: Notified through Extra Ordinary Gazette vide REGD. No. D. L.-33004/99 No.\n45] dated 18.02.2015\nSubject: “Policy on Use of IT Resources of Government of India”\nhttp://deity.gov.in/sites/upload_files/dit/files/Policy%20on%20use%20of%20IT%20re\nsources%20of%20Government%20of%20India.pdf"
+            ],
+            [
+                "7",
+                "Chapter 7: Policy On Collaborative Application Development by Opening the\nSource Code of Government Applications"
+            ],
+            [
+                null,
+                "Status: Gazette Notification sent through 2(14)/2014-EG-II Dated: 11th May, 2015\nSubject: “Policy On Collaborative Application Development by Opening the Source\nCode of Government Applications”\nhttp://deity.gov.in/sites/upload_files/dit/files/policy_government_application.pdf"
+            ],
+            [
+                "8",
+                "Chapter 8: Application Development & Re-Engineering Guidelines for Cloud\nReady Applications"
+            ],
+            [
+                null,
+                "Subject: Guidelines approved by Secretary through 2(8)/2013–EG-II Dated: 27th\nOctober ‘14\nTitle: “Software Development & Re-Engineering Guidelines for Cloud Ready\nApplications”\nhttp://deity.gov.in/sites/upload_files/dit/files/Application_Development_Re-\nEngineering_Guidelines.pdf"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,3 @@
+strategy,total_chunks,hits,hit_rate,average_chunk_size
+Fixed-size Chunking,1186,10,100.0,449.98
+Heading-based Chunking,613,10,100.0,770.8
