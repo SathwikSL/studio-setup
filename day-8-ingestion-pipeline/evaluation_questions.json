@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": 1,
+    "question": "What is the purpose of the Security Policy for User?",
+    "expected_source": "15rpr.pdf",
+    "keywords": ["secure", "acceptable use", "client systems"]
+  },
+  {
+    "id": 2,
+    "question": "What responsibilities does a user have when using a client system?",
+    "expected_source": "15rpr.pdf",
+    "keywords": ["user", "responsible", "client system", "activities"]
+  },
+  {
+    "id": 3,
+    "question": "What precautions should users follow regarding passwords and email usage?",
+    "expected_source": "15rpr.pdf",
+    "keywords": ["password", "email", "not be shared", "official communication"]
+  },
+  {
+    "id": 4,
+    "question": "What is the main purpose of CERT-In's information security guidelines?",
+    "expected_source": "Circular_wqly_2024-07-24.pdf",
+    "keywords": ["information security", "cybersecurity", "prevention", "response"]
+  },
+  {
+    "id": 5,
+    "question": "Which government entities are covered by the CERT-In guidelines?",
+    "expected_source": "Circular_wqly_2024-07-24.pdf",
+    "keywords": ["ministries", "departments", "government institutions", "public sector"]
+  },
+  {
+    "id": 6,
+    "question": "What are the major areas covered by the information security guidelines?",
+    "expected_source": "Circular_wqly_2024-07-24.pdf",
+    "keywords": ["network", "identity", "application security", "data security"]
+  },
+  {
+    "id": 7,
+    "question": "What is the role of e-Governance in achieving the Digital India vision?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["e-Governance", "Digital India", "implementation", "policy initiatives"]
+  },
+  {
+    "id": 8,
+    "question": "What is the purpose of adopting open-source software in government organizations?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["open source software", "strategic control", "business continuity"]
+  },
+  {
+    "id": 9,
+    "question": "What are the major policy initiatives covered in the e-Governance domain?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["e-Kranti", "open APIs", "email policy", "IT resources", "cloud ready"]
+  },
+  {
+    "id": 10,
+    "question": "How do the e-Governance policies help deliver services to citizens?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["electronically", "efficient", "transparent", "affordable"]
+  }
+]

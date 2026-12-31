@@ -14,3 +14,15 @@ __pycache__/
 
 # System files
 .DS_Store
+
+# Pytest
+.pytest_cache/
+
+# Logs
+tickets.log
+
+# Test reports
+data/qdrant_db/
+
+# Qdrant generated database
+**/data/qdrant_db/

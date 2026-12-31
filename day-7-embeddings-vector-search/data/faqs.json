@@ -1,0 +1,252 @@
+[
+  {
+    "id": "FAQ01",
+    "question": "How can I reset my password?",
+    "answer": "Select Forgot Password on the login page and follow the instructions sent to your registered email."
+  },
+  {
+    "id": "FAQ02",
+    "question": "How do I change my registered email address?",
+    "answer": "Open Account Settings, choose Personal Information, update your email address, and verify the new address."
+  },
+  {
+    "id": "FAQ03",
+    "question": "How can I unlock my account after too many failed login attempts?",
+    "answer": "Wait for the temporary lockout to expire or contact the IT support team to request an account unlock."
+  },
+  {
+    "id": "FAQ04",
+    "question": "I cannot remember my username. How can I find it?",
+    "answer": "Check your account registration email or contact support with the identity details required for verification."
+  },
+  {
+    "id": "FAQ05",
+    "question": "How do I enable two-factor authentication?",
+    "answer": "Open Security Settings, select Two-Factor Authentication, and follow the setup instructions."
+  },
+  {
+    "id": "FAQ06",
+    "question": "Why am I not receiving the password reset email?",
+    "answer": "Check your spam folder and confirm that you entered the registered email address. If it still does not arrive, contact support."
+  },
+  {
+    "id": "FAQ07",
+    "question": "How can I update my phone number?",
+    "answer": "Go to Account Settings, open Personal Information, edit your phone number, and complete any verification step."
+  },
+  {
+    "id": "FAQ08",
+    "question": "How do I sign out of my account on all devices?",
+    "answer": "Open Security Settings and use the Sign Out of All Devices option. Change your password if you suspect unauthorized access."
+  },
+  {
+    "id": "FAQ09",
+    "question": "What should I do if I see an unrecognized login?",
+    "answer": "Change your password immediately, enable two-factor authentication, and report the activity to IT support."
+  },
+  {
+    "id": "FAQ10",
+    "question": "How can I create a new support account?",
+    "answer": "Use the registration page, enter the required details, and verify your email address to activate the account."
+  },
+  {
+    "id": "FAQ11",
+    "question": "How do I install approved software on my computer?",
+    "answer": "Use the organization's software portal or contact IT support to request installation of approved software."
+  },
+  {
+    "id": "FAQ12",
+    "question": "An application is not opening. What should I do?",
+    "answer": "Restart the application and your computer, check for updates, and contact support if the issue continues."
+  },
+  {
+    "id": "FAQ13",
+    "question": "How can I update an installed application?",
+    "answer": "Open the application's update option or the approved software portal and install the available update."
+  },
+  {
+    "id": "FAQ14",
+    "question": "My computer is running slowly. How can I improve its performance?",
+    "answer": "Close unused applications, restart the computer, check available storage, and contact IT support if the problem persists."
+  },
+  {
+    "id": "FAQ15",
+    "question": "How do I request administrator access to install a program?",
+    "answer": "Submit an IT access request explaining the software and business need. The support team will review the request."
+  },
+  {
+    "id": "FAQ16",
+    "question": "What should I do if my computer freezes?",
+    "answer": "Wait briefly, try closing the unresponsive application, and restart the computer if necessary. Report repeated freezes to support."
+  },
+  {
+    "id": "FAQ17",
+    "question": "How can I connect a printer to my computer?",
+    "answer": "Connect the printer to the network or computer, add it through system printer settings, and install the approved driver."
+  },
+  {
+    "id": "FAQ18",
+    "question": "My printer is not printing. How can I fix it?",
+    "answer": "Check power, paper, ink or toner, connections, and the print queue. Restart the printer and contact support if it still fails."
+  },
+  {
+    "id": "FAQ19",
+    "question": "How do I request a new keyboard or mouse?",
+    "answer": "Create a hardware support ticket describing the equipment needed and the reason for the request."
+  },
+  {
+    "id": "FAQ20",
+    "question": "What should I do if my laptop battery is draining quickly?",
+    "answer": "Check battery usage, reduce unnecessary background activity, and contact IT support if the battery may need service."
+  },
+  {
+    "id": "FAQ21",
+    "question": "I cannot connect to the office Wi-Fi. What should I check?",
+    "answer": "Confirm Wi-Fi is enabled, select the correct office network, and re-enter your credentials. Contact support if connection fails."
+  },
+  {
+    "id": "FAQ22",
+    "question": "Why is my internet connection very slow?",
+    "answer": "Check whether other devices are affected, restart your router if permitted, and report continued slowness to the network team."
+  },
+  {
+    "id": "FAQ23",
+    "question": "How do I connect to the company VPN?",
+    "answer": "Open the approved VPN client, enter your organization credentials, and complete any required multi-factor verification."
+  },
+  {
+    "id": "FAQ24",
+    "question": "The VPN disconnects frequently. What can I do?",
+    "answer": "Check your internet stability, update the VPN client, and contact the network team with the time and details of disconnections."
+  },
+  {
+    "id": "FAQ25",
+    "question": "How can I access shared network folders?",
+    "answer": "Connect to the organization network or VPN and open the shared folder using the path provided by your team."
+  },
+  {
+    "id": "FAQ26",
+    "question": "I cannot open a shared folder. How do I get access?",
+    "answer": "Request access from the folder owner or submit an IT ticket with the folder name and required permission."
+  },
+  {
+    "id": "FAQ27",
+    "question": "How do I report a network outage?",
+    "answer": "Create a network support ticket with your location, affected services, and when the outage began."
+  },
+  {
+    "id": "FAQ28",
+    "question": "My browser cannot open a website. What should I try?",
+    "answer": "Check your internet connection, try another browser, and clear the browser cache. Report the website and error message if it continues."
+  },
+  {
+    "id": "FAQ29",
+    "question": "How can I set up my work email on a phone?",
+    "answer": "Install the organization-approved mail application and follow the account setup instructions provided by IT."
+  },
+  {
+    "id": "FAQ30",
+    "question": "I am unable to send emails. What should I check?",
+    "answer": "Check your internet connection, recipient address, mailbox storage, and any error message. Contact email support if needed."
+  },
+  {
+    "id": "FAQ31",
+    "question": "Why are emails going into my spam folder?",
+    "answer": "Review your spam settings and mark trusted messages as not spam. Report persistent filtering problems to the email support team."
+  },
+  {
+    "id": "FAQ32",
+    "question": "How do I create an email signature?",
+    "answer": "Open your email application's settings, find the signature section, and enter the required signature text."
+  },
+  {
+    "id": "FAQ33",
+    "question": "How can I recover a deleted email?",
+    "answer": "Check the Deleted Items or Trash folder and use the restore option if the message is still available."
+  },
+  {
+    "id": "FAQ34",
+    "question": "My mailbox is full. How can I free up space?",
+    "answer": "Delete or archive unnecessary messages and large attachments, then empty the Deleted Items folder if appropriate."
+  },
+  {
+    "id": "FAQ35",
+    "question": "How do I schedule a meeting using the company calendar?",
+    "answer": "Open the calendar application, create a new event, add attendees, choose a time, and send the invitation."
+  },
+  {
+    "id": "FAQ36",
+    "question": "How can I share a document with my team?",
+    "answer": "Save the document in an approved shared workspace and grant the required people viewing or editing permission."
+  },
+  {
+    "id": "FAQ37",
+    "question": "I accidentally deleted an important file. Can it be restored?",
+    "answer": "Check the Recycle Bin or Trash and the organization's file recovery options. Contact support promptly if it is not there."
+  },
+  {
+    "id": "FAQ38",
+    "question": "How do I request access to a project management tool?",
+    "answer": "Submit an access request with the tool name, project, and permission level required."
+  },
+  {
+    "id": "FAQ39",
+    "question": "A video meeting has no sound. How can I fix it?",
+    "answer": "Check the selected speaker and microphone, device volume, mute settings, and application permissions."
+  },
+  {
+    "id": "FAQ40",
+    "question": "My webcam is not detected during a meeting. What should I do?",
+    "answer": "Check the camera connection and privacy permissions, close other applications using the camera, and restart the meeting application."
+  },
+  {
+    "id": "FAQ41",
+    "question": "How do I report a suspected phishing email?",
+    "answer": "Do not click links or open attachments. Use the organization's phishing-report option or forward the message to the security team as instructed."
+  },
+  {
+    "id": "FAQ42",
+    "question": "What should I do if I lose my work laptop?",
+    "answer": "Report the loss immediately to IT and your manager so the device and account access can be protected."
+  },
+  {
+    "id": "FAQ43",
+    "question": "How can I report a computer virus warning?",
+    "answer": "Disconnect from the network if instructed by your organization's policy, avoid interacting with suspicious files, and contact IT security immediately."
+  },
+  {
+    "id": "FAQ44",
+    "question": "How do I create a support ticket?",
+    "answer": "Open the support portal, select the issue category, describe the problem, add relevant details, and submit the ticket."
+  },
+  {
+    "id": "FAQ45",
+    "question": "How can I check the status of my support ticket?",
+    "answer": "Open the support portal and view My Tickets to see the current status and any updates."
+  },
+  {
+    "id": "FAQ46",
+    "question": "How do I add more information to an existing ticket?",
+    "answer": "Open the ticket in the support portal, add a comment or attachment, and save the update."
+  },
+  {
+    "id": "FAQ47",
+    "question": "When should I mark a support issue as urgent?",
+    "answer": "Choose the urgent priority when the issue causes a serious business disruption or affects critical services, following your organization's priority policy."
+  },
+  {
+    "id": "FAQ48",
+    "question": "How can I contact the IT helpdesk?",
+    "answer": "Use the organization's support portal, helpdesk email, or published support phone number."
+  },
+  {
+    "id": "FAQ49",
+    "question": "What details should I include when reporting a technical issue?",
+    "answer": "Include the affected device or application, what happened, any error message, when it started, and steps already tried."
+  },
+  {
+    "id": "FAQ50",
+    "question": "How do I close a support ticket after my issue is fixed?",
+    "answer": "Open the ticket, confirm that the issue is resolved, and select the Close or Resolve option if available."
+  }
+]
