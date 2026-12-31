@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "question": "What is the purpose of the Security Policy for User?",
+    "expected_source": "15rpr.pdf",
+    "keywords": ["secure", "acceptable use", "client systems"]
+  },
+  {
+    "id": 2,
+    "question": "What responsibilities does a user have when using a client system?",
+    "expected_source": "15rpr.pdf",
+    "keywords": ["user", "responsible", "client system", "activities"]
+  },
+  {
+    "id": 3,
+    "question": "What precautions should users follow regarding passwords and email usage?",
+    "expected_source": "15rpr.pdf",
+    "keywords": ["password", "email", "not be shared", "official communication"]
+  },
+  {
+    "id": 4,
+    "question": "What is the main purpose of CERT-In's information security guidelines?",
+    "expected_source": "Circular_wqly_2024-07-24.pdf",
+    "keywords": ["information security", "cybersecurity", "prevention", "response"]
+  },
+  {
+    "id": 5,
+    "question": "Which government entities are covered by the CERT-In guidelines?",
+    "expected_source": "Circular_wqly_2024-07-24.pdf",
+    "keywords": ["ministries", "departments", "government institutions", "public sector"]
+  },
+  {
+    "id": 6,
+    "question": "What are the major areas covered by the information security guidelines?",
+    "expected_source": "Circular_wqly_2024-07-24.pdf",
+    "keywords": ["network", "identity", "application security", "data security"]
+  },
+  {
+    "id": 7,
+    "question": "What is the role of e-Governance in achieving the Digital India vision?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["e-Governance", "Digital India", "implementation", "policy initiatives"]
+  },
+  {
+    "id": 8,
+    "question": "What is the purpose of adopting open-source software in government organizations?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["open source software", "strategic control", "business continuity"]
+  },
+  {
+    "id": 9,
+    "question": "What are the major policy initiatives covered in the e-Governance domain?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["e-Kranti", "open APIs", "email policy", "IT resources", "cloud ready"]
+  },
+  {
+    "id": 10,
+    "question": "How do the e-Governance policies help deliver services to citizens?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["electronically", "efficient", "transparent", "affordable"]
+  },
+  {
+    "id": 11,
+    "question": "பயனர் பாதுகாப்புக் கொள்கையின் நோக்கம் என்ன?",
+    "expected_source": "15rpr.pdf",
+    "keywords": ["பாதுகாப்பு", "பயனர்", "Security Policy", "acceptable use"]
+  },
+  {
+    "id": 12,
+    "question": "கடவுச்சொற்கள் மற்றும் மின்னஞ்சலைப் பயன்படுத்தும்போது பயனர்கள் என்ன முன்னெச்சரிக்கைகளைப் பின்பற்ற வேண்டும்?",
+    "expected_source": "15rpr.pdf",
+    "keywords": ["கடவுச்சொல்", "மின்னஞ்சல்", "password", "email"]
+  },
+  {
+    "id": 13,
+    "question": "CERT-In தகவல் பாதுகாப்பு வழிகாட்டுதல்களின் முக்கிய நோக்கம் என்ன?",
+    "expected_source": "Circular_wqly_2024-07-24.pdf",
+    "keywords": ["தகவல் பாதுகாப்பு", "வழிகாட்டுதல்கள்", "information security", "cybersecurity"]
+  },
+  {
+    "id": 14,
+    "question": "தகவல் பாதுகாப்பு வழிகாட்டுதல்கள் எந்த முக்கியப் பகுதிகளை உள்ளடக்குகின்றன?",
+    "expected_source": "Circular_wqly_2024-07-24.pdf",
+    "keywords": ["பாதுகாப்பு", "வலைப்பின்னல்", "network", "application security", "data security"]
+  },
+  {
+    "id": 15,
+    "question": "அரசு நிறுவனங்களில் திறந்த மூல மென்பொருளைப் பயன்படுத்துவதன் நோக்கம் என்ன?",
+    "expected_source": "Policy-Document.pdf",
+    "keywords": ["திறந்த மூல மென்பொருள்", "அரசு நிறுவனங்கள்", "open source software", "business continuity"]
+  }
+]

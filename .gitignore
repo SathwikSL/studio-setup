@@ -22,3 +22,7 @@ __pycache__/
 tickets.log
 
 # Test reports
+data/qdrant_db/
+
+# Qdrant generated database
+**/data/qdrant_db/
